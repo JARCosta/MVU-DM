@@ -1,7 +1,7 @@
-PWD c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation
+PWD c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex
 INPUT C:\Users\jar\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\main.tex
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.log
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\main.tex
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.log
 INPUT .\istulthesis.cls
 INPUT istulthesis.cls
 INPUT C:\Program Files\MiKTeX\tex\latex\base\report.cls
@@ -408,7 +408,7 @@ INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\glossaries\styles\glossary-s
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\supertabular\supertabular.sty
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\glossaries\styles\glossary-tree.sty
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\glossaries\styles\glossary-tree.sty
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.glo
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.glo
 INPUT .\Chapters\Glossary.tex
 INPUT .\Chapters\Glossary.tex
 INPUT Chapters\Glossary.tex
@@ -421,13 +421,13 @@ INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\minitoc.sty
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\minitoc.sty
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\mtcmess.sty
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\mtcmess.sty
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc0
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc0
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc0
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc0
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc0
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc0
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc0
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc0
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc0
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc0
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\acadian.mld
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\acadian.mld
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\acadien.mld
@@ -867,10 +867,10 @@ INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\english.mld
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\minitoc\english.mld
 INPUT C:\Program Files\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
 INPUT C:\Program Files\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.aux
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.aux
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.aux
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.aux
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.aux
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.aux
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.aux
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.aux
 INPUT C:\Program Files\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Program Files\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Program Files\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
@@ -882,14 +882,14 @@ INPUT C:\Program Files\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\ucs\ucsencs.def
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\ucs\ucsencs.def
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\ucs\ucsencs.def
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.pdf
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.pdf
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
 INPUT .\Front_Cover.tex
 INPUT .\Front_Cover.tex
 INPUT .\Front_Cover.tex
@@ -914,7 +914,7 @@ INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\helvetic\phvr8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvr8r.tfm
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.xdy
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.xdy
 INPUT .\Copyright.tex
 INPUT .\Copyright.tex
 INPUT Copyright.tex
@@ -949,16 +949,16 @@ INPUT Chapters\PT-Resumo.tex
 INPUT .\Chapters\PT-PalavrasChave.tex
 INPUT .\Chapters\PT-PalavrasChave.tex
 INPUT Chapters\PT-PalavrasChave.tex
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.toc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.toc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.toc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.toc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.toc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.toc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.toc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.toc
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsa.fd
@@ -973,7 +973,7 @@ INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsb.fd
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.toc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.toc
 INPUT .\Chapters\Acronyms.tex
 INPUT .\Chapters\Acronyms.tex
 INPUT Chapters\Acronyms.tex
@@ -985,14 +985,14 @@ INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\psnfss\t1pbk.fd
 INPUT C:\Users\jar\AppData\Roaming\MiKTeX\tex\latex\psnfss\t1pbk.fd
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\bookman\pbkd8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\bookman\pbkd8t.tfm
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\cm\cmr9.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\cm\cmr6.tfm
@@ -1006,7 +1006,7 @@ INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
@@ -1024,15 +1024,15 @@ INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\helvetic\phvr8c.vf
 INPUT .\Chapters\2_Literature_Review.tex
 INPUT .\Chapters\2_Literature_Review.tex
 INPUT Chapters\2_Literature_Review.tex
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\cm\cmbx10.tfm
@@ -1067,15 +1067,15 @@ INPUT Chapters\3_Related_Work.tex
 INPUT .\Chapters\4_Proposed_Approach.tex
 INPUT .\Chapters\4_Proposed_Approach.tex
 INPUT Chapters\4_Proposed_Approach.tex
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
 INPUT .\Images\1a.paralell.original.0.pdf
 INPUT .\Images\1a.paralell.original.0.pdf
 INPUT .\Images\1a.paralell.original.0.pdf
@@ -1133,15 +1133,15 @@ INPUT .\Images\2d.paralell.linearised.representative.pdf
 INPUT .\Chapters\5_Result_assessment.tex
 INPUT .\Chapters\5_Result_assessment.tex
 INPUT Chapters\5_Result_assessment.tex
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
 INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ectt1000.tfm
 INPUT .\Images\3a.broken.s_curve.original.pdf
 INPUT .\Images\3a.broken.s_curve.original.pdf
@@ -1170,59 +1170,59 @@ INPUT .\Images\3d.four.moons.original.pdf
 INPUT .\Chapters\6_Conclusion.tex
 INPUT .\Chapters\6_Conclusion.tex
 INPUT Chapters\6_Conclusion.tex
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.bbl
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.bbl
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.bbl
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.bbl
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.bbl
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.bbl
 INPUT .\Chapters\Appendix.tex
 INPUT .\Chapters\Appendix.tex
 INPUT Chapters\Appendix.tex
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.soc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.loc
-OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.maf
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt6
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt5
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt4
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt3
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt2
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mtc1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlf1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.mlt1
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.aux
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
-INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\Dissertation\out\main.out
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.soc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.loc
+OUTPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.maf
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt6
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt5
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt4
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt3
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt2
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mtc1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlf1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.mlt1
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.aux
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
+INPUT c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\4.Dissertation\tex\out\main.out
 INPUT C:\Users\jar\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
 INPUT C:\Users\jar\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmbsy10.pfb

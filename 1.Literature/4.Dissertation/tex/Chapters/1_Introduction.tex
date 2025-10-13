@@ -31,7 +31,6 @@ Despite these strengths, \ac{MVU} faces significant practical limitations that r
 \item data exhibit natural clustering or multimodal distributions;
 \item sampling is irregular or sparse in certain regions;
 \item noise or outliers create artificial disconnections; or
-\item the intrinsic structure consists of multiple separate manifolds.
 \end{inparaenum}
 
 When the neighborhood graph is disconnected, the resulting semidefinite program becomes ill-conditioned or infeasible, preventing the application of standard \ac{MVU}.
@@ -70,14 +69,12 @@ The main contributions of this work are:
 
 This thesis is organized as follows:
 
-\textbf{Chapter 2} provides a comprehensive literature review covering convex optimization foundations, dimensionality reduction techniques (both linear and nonlinear), and existing approaches for handling disconnected manifolds. We examine the theoretical background of \ac{MVU} and related methods in detail.
+\textbf{Chapter 2} provides a comprehensive literature review covering convex optimization foundations, dimensionality reduction techniques (both linear and nonlinear), and existing approaches for handling disconnected manifolds. We examine the theoretical background of \ac{MVU} and related spectral methods in detail. Additionally, we acknowledge some related work: non-spectral methods, some out-of-sample extensions, the Enhanced Neighborhood Graph method, and other approaches for addressing connectivity issues in nonlinear dimensionality reduction.
 
-\textbf{Chapter 3} discusses related work, focusing on out-of-sample extensions, the Enhanced Neighborhood Graph method, and other approaches for addressing connectivity issues in manifold learning.
+\textbf{Chapter 3} presents our proposed \ac{MVU-DM} algorithm, including detailed descriptions of the local and global stages, representative point selection strategies, inter-component connection methods, and computational complexity analysis.
 
-\textbf{Chapter 4} presents our proposed \ac{MVU-DM} algorithm, including detailed descriptions of the local and global stages, representative point selection strategies, inter-component connection methods, and computational complexity analysis.
+\textbf{Chapter 4} provides comprehensive experimental evaluation, including dataset descriptions, evaluation metrics, comparative results, and analysis of computational performance. We demonstrate the effectiveness of \ac{MVU-DM} across various scenarios and discuss the implications of our findings.
 
-\textbf{Chapter 5} provides comprehensive experimental evaluation, including dataset descriptions, evaluation metrics, comparative results, and analysis of computational performance. We demonstrate the effectiveness of \ac{MVU-DM} across various scenarios and discuss the implications of our findings.
-
-\textbf{Chapter 6} concludes the thesis with a summary of contributions, discussion of limitations, and directions for future research.
+\textbf{Chapter 5} concludes the thesis with a summary of contributions, discussion of limitations, and directions for future research.
 
 This work advances the state-of-the-art in nonlinear dimensionality reduction by making \ac{MVU} applicable to a broader class of real-world problems while maintaining its desirable theoretical properties and improving its computational tractability.

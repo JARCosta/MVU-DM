@@ -94,6 +94,7 @@ if __name__ == "__main__":
 
     elif args.paper == "dev":
         models = [
+            "pca",
             "isomap",
             "isomap.eng",
             "lle",
@@ -104,10 +105,9 @@ if __name__ == "__main__":
             "tsne",
             "mvu",
             "mvu.eng",
-            "mvu.based",            
+            "mvu.based",
         ]
         dataset_list = [
-
 
 
             # 'swiss', # Fully connected
@@ -137,7 +137,7 @@ if __name__ == "__main__":
             # "flowers", # Fully connected
             # "imagenet",
             # "inat",
-
+            # "usps", # Fully connected
             ]
 
     elif args.paper == "none":

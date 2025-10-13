@@ -6,9 +6,9 @@ Both out-of-sample extensions and disconnection handling present improvements to
 
 By significantly reducing the overall density of the data, the out-of-sample extensions might emphasize the presence of noise and disconnections. This is particularly true when the data is already sparse or contains outliers. In such cases, the reduced density can lead to a loss of important structural information, making it more challenging to capture the underlying manifold accurately. Additionally, out-of-sample extensions typically rely on the assumption that new data points are similar to those in the training set. If the new points are significantly different or if they lie in regions of the space that were not well-represented in the original dataset, the extension may fail to provide meaningful embeddings. This latter issue is particularly relevant when using the Nyström method to treat disjoint datasets, where the kernel is computed for one component and then extended to the rest of the components, which may be very different from the first one.
 
-The \ac{ENG} method assumes a constant intrinsic dimensionality along different regions of the manifold. This assumption is not always valid, as some manifolds may exhibit varying intrinsic dimensionalities in different areas. Additionally, this intrinsic dimensionality is required to be computed as a prerequisite, before any type of linearization is done.
+The \ac{ENG} method assumes a constant intrinsic dimensionality along different regions of the manifold. This assumption is not always valid, as some manifolds may exhibit varying intrinsic dimensionalities in different areas. Additionally, this intrinsic dimensionality is required to be computed as a prerequisite, before any type of linearization is done, obligating the method to rely on potentially inaccurate estimates.
 
-Furthermore, and general to the connection inserting extensions, attempting to make the k-NN graph fully connected, meaning the dimensionality reduction process is guaranteed to be computationally as expensive or more than the regular \ac{MVU}. Particularly, the \ac{ENG} creates multiple connections to represent the relationship between two disconnected components, which may be unnecessary or further complicate the dimensionality reduction task. The amount of connections created is also dependent on the intrinsic dimensionality of the data, which is either a user-defined parameter or estimated using a Maximum Likelihood Estimator method. This estimation may not be accurate, leading to suboptimal connections between components.
+Furthermore, and general to the connection inserting extensions, attempting to make the k-NN graph fully connected, meaning the dimensionality reduction process is guaranteed to be computationally as expensive or more than the regular \ac{MVU}. Particularly, the \ac{ENG} creates multiple connections to represent the relationship between two disconnected components, which may be unnecessary or further complicate the dimensionality reduction task. The amount of connections created is also dependent on the intrinsic dimensionality of the data, which is either a user-defined parameter or estimated using a Maximum Likelihood Estimator method. This estimation may not be accurate, leading to wrongly added connections between components.
 
 To address these limitations, a new extension is proposed, combining the advantages of both out-of-sample extensions and disconnection handling methods. This new extension aims to efficiently manage disconnected data while also being capable of handling large datasets through parallelization.
 
@@ -57,7 +57,7 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
 
 
     \subsection{Local Stage}
-        The local stage of the \ac{MVU-DM} algorithm focuses on independently applying the \ac{MVU} algorithm to each disjoint component of the dataset. This stage is crucial for capturing the intrinsic structure of each manifold while ensuring that the local relationships between data points are preserved. This is the key improvement over the vanilla \ac{MVU} and the \ac{ENG}. These, instead of computing disjoint components individually, connect them, ending up with at least $n \times k$ connections, and a kernel matrix of size $n \times n$. \ac{MVU-DM} instead embeds each component individually, resulting in smaller kernel matrices of size $n_p \times n_p$, where $n_p$ is the number of points in component $p$. It is mathematically proven that the computational complexity of a regular \ac{MVU} grows cubically with the number of points \cite{cube}, thus, by dividing the dataset into $C$ components, the overall computational complexity is significantly reduced to $\sum_{p=1}^{C} O((n_p k)^3)$.
+        The local stage of the \ac{MVU-DM} algorithm focuses on independently applying the \ac{MVU} algorithm to each disjoint component of the dataset. This stage is crucial for capturing the intrinsic structure of each manifold while ensuring that the local relationships between data points are preserved. This is the key improvement over the vanilla \ac{MVU} and the \ac{ENG}. These, instead of computing disjoint components individually, connect them, ending up with at least $n \times k$ connections, and a kernel matrix of size $n \times n$. \ac{MVU-DM} instead embeds each component individually, resulting in smaller kernel matrices of size $n_p \times n_p$, where $n_p$ is the number of points in component $p$. It is mathematically proven that the computational complexity of a regular \ac{MVU} grows cubically \cite{cube}, $O(n^3k^3)$. Thus, by dividing the dataset into $C$ components, the overall computational complexity is significantly reduced to $\sum_{p=1}^{C} O((n_p k)^3)$.
 
         To distinguish between the different components, the extension builds the k-NN graph, with $k$ as a user-defined parameter. The graph is then analyzed to find its connected components, which represent the disjoint manifolds in the dataset, possibly through a Depth-First Search (DFS) or Breadth-First Search (BFS) algorithm. Each connected component is then treated as an independent dataset, and the \ac{MVU} algorithm is applied to each component separately.
 
@@ -74,15 +74,13 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
             \label{fig:component_linearization}
         \end{figure}
 
-        After obtaining each component's embeddings, the next step is to find a reasonable way to position these embeddings in a common low-dimensional space. This is done by selecting a set of reference points for each component, which will be used to represent the component in the global structure. These reference points should ideally capture the essential geometry of the component's geometry and distribution. Several strategies can be employed to select these representative points, including:
+        After obtaining each component's embeddings, the next step is to find a reasonable way to position these embeddings in a common low-dimensional space. This is done by selecting a set of reference points for each component, which will be used to represent the component in the global structure. These reference points should ideally capture each component's geometry and distribution. Several strategies can be employed to select these representative points, including:
         \begin{inparaenum}[(a)]
             \item computing the principal $d$ directions, and selecting the outmost points as representative points, selecting $2d$ points;
             \item iteratively selecting the points that are maximally distant from the already chosen representative points, selecting $2^d$ points;
             \item compute the convex hull of each component, and use its vertices as representative points.
         \end{inparaenum}
-        The methods tested were (a) and (b), with (a) being the default method. The number of points mentioned is the minimum to guarantee the representation of all dimensions; those were the values used for the experiments.
-
-
+        The methods tested were (a) and (b), with (a) being chosen as the default method. The number of points mentioned is the minimum to guarantee the representation of all dimensions; those were the values used for the experiments. The final approach to chose representative points was excluded from the experiments, as it was found to select more datapoints than necessary, alongside with being susceptible to noise and outliers.
 
         \begin{figure}[htbp]
             \centering
@@ -130,7 +128,7 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
             \end{bmatrix}
             = \begin{bmatrix}
                 \boldsymbol{{\mathcal{Y'}}}_p & \boldsymbol{1}
-            \end{bmatrix}^\dag \boldsymbol{Z}_p,
+            \end{bmatrix}^{-1} \boldsymbol{Z}_p,
         \end{equation}
         where $\boldsymbol{{\mathcal{Y'}}}_p$ the local embeddings $\boldsymbol{{\mathcal{Y}}}_p$ while restricted to the set $\boldsymbol{{\mathcal{Z}}}_p$, and $\boldsymbol{Z}_p$ is the global embeddings of the same set.
 

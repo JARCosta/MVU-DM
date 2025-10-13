@@ -306,3 +306,29 @@ def inat():
     X, labels = np.vstack(X), np.vstack(labels)
     X = X.astype(np.float64)
     return X, labels, None
+
+def usps():
+    dir = datasets_dir + "/usps/"
+    file_dir = dir + "usps.h5"
+
+    import h5py
+    with h5py.File(file_dir, 'r') as f:
+        train = f['train']
+        test = f['test']
+
+        X_train = np.array(train['data'])
+        labels_train = np.array(train['target'])
+
+        X_test = np.array(test['data'])
+        labels_test = np.array(test['target'])
+
+    print(X_train, X_train.shape)
+    print(labels_train, labels_train.shape)
+
+    print(X_test, X_test.shape)
+    print(labels_test, labels_test.shape)
+
+    X = np.vstack([X_train, X_test])
+    labels = np.hstack([labels_train, labels_test]).reshape(-1, 1)
+
+    return X, labels, None

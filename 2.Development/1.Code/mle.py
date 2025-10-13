@@ -7,7 +7,7 @@ utils.stamp = utils.Stamp()
 
 
 for dataname in datasets:
-    if dataname not in ["mnist", "coil20", "hiva", "olivetti", "cifar10", "animalface", "flowers", "carnivores", "cancer", "imagenet", "inat"]:
+    if dataname not in ["mnist", "coil20", "hiva", "olivetti", "cifar10", "animalface", "flowers", "carnivores", "cancer", "imagenet", "inat", "usps"]:
 
         X, labels, _ = get_dataset(dataname, n_points=2000, noise=0.0, random_state=42, cached=False)
         mle_estimator = skdim.id.MLE()

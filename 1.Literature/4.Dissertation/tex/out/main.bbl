@@ -87,6 +87,17 @@ B.~Sch{\"o}lkopf, A.~Smola, and K.-R. M{\"u}ller, ``Nonlinear component
   analysis as a kernel eigenvalue problem,'' \emph{Neural computation},
   vol.~10, no.~5, pp. 1299--1319, 1998.
 
+\bibitem{som}
+T.~Kohonen, ``The self-organizing map,'' \emph{Proceedings of the IEEE},
+  vol.~78, no.~9, pp. 1464--1480, 2002.
+
+\bibitem{umap}
+\BIBentryALTinterwordspacing
+L.~McInnes, J.~Healy, and J.~Melville, ``Umap: Uniform manifold approximation
+  and projection for dimension reduction,'' 2020. [Online]. Available:
+  \url{https://arxiv.org/abs/1802.03426}
+\BIBentrySTDinterwordspacing
+
 \bibitem{nystrom}
 C.~Williams and M.~Seeger, ``Using the nystr{\"o}m method to speed up kernel
   machines,'' \emph{Advances in neural information processing systems},

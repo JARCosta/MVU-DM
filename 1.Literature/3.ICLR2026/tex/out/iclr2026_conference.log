@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.9.27)  7 OCT 2025 14:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.9.27)  13 OCT 2025 22:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**c:/Users/jar/OneDrive-UL/IST/5th_year/52_Dissertation/iclr2026/iclr2026_conference.tex
-(c:/Users/jar/OneDrive-UL/IST/5th_year/52_Dissertation/iclr2026/iclr2026_conference.tex
+**c:/Users/jar/OneDrive-UL/IST/5th_year/MVU-DM/1.Literature/3.ICLR2026/tex/iclr2026_conference.tex
+(c:/Users/jar/OneDrive-UL/IST/5th_year/MVU-DM/1.Literature/3.ICLR2026/tex/iclr2026_conference.tex
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-09-02>
 (C:\Program Files\MiKTeX\tex/latex/base\article.cls
@@ -326,13 +326,13 @@ Package caption Info: New subtype `subtable' on input line 238.
 \c@subtable=\count322
 )
 \colheight=\skip68
-LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 68.
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 54.
  (C:\Users\jar\AppData\Roaming\MiKTeX\tex/latex/psnfss\ot1ptm.fd
 File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 ) (C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-06-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count323
-) (c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.aux
+) (c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.aux
 
 LaTeX Warning: Label `fig:representative-points-orig' multiply defined.
 
@@ -363,24 +363,24 @@ LaTeX Warning: Label `fig:representative-points' multiply defined.
 )
 \openout1 = `iclr2026_conference.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 68.
-LaTeX Font Info:    ... okay on input line 68.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 54.
+LaTeX Font Info:    ... okay on input line 54.
  (C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count324
@@ -400,18 +400,18 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 68.
- (c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.out) (c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.out)
+Package hyperref Info: Link coloring OFF on input line 54.
+ (c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.out) (c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.out)
 \@outlinefile=\write4
 \openout4 = `iclr2026_conference.out'.
 
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 72.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 58.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 72.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 58.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
@@ -421,61 +421,57 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ]
 
 [2]
-Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on input line 154.
-
-
-[3]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 172.
+Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on input line 140.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 158.
  (C:\Users\jar\AppData\Roaming\MiKTeX\tex/latex/psnfss\ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-Underfull \vbox (badness 1286) has occurred while \output is active []
 
-
+[3]
 
 [4]
-<images/1a.paralell.original.0.pdf, id=270, 343.2825pt x 343.2825pt>
+<images/1a.paralell.original.0.pdf, id=269, 343.2825pt x 343.2825pt>
 File: images/1a.paralell.original.0.pdf Graphic file (type pdf)
 <use images/1a.paralell.original.0.pdf>
-Package pdftex.def Info: images/1a.paralell.original.0.pdf  used on input line 198.
+Package pdftex.def Info: images/1a.paralell.original.0.pdf  used on input line 184.
 (pdftex.def)             Requested size: 127.1981pt x 127.19586pt.
-<images/1b.paralell.linearised.0.pdf, id=271, 292.69351pt x 292.69351pt>
+<images/1b.paralell.linearised.0.pdf, id=270, 292.69351pt x 292.69351pt>
 File: images/1b.paralell.linearised.0.pdf Graphic file (type pdf)
 <use images/1b.paralell.linearised.0.pdf>
-Package pdftex.def Info: images/1b.paralell.linearised.0.pdf  used on input line 204.
+Package pdftex.def Info: images/1b.paralell.linearised.0.pdf  used on input line 190.
 (pdftex.def)             Requested size: 127.1981pt x 127.20006pt.
-<images/1c.paralell.linearised.representative.0.pdf, id=272, 292.69351pt x 292.69351pt>
+<images/1c.paralell.linearised.representative.0.pdf, id=271, 292.69351pt x 292.69351pt>
 File: images/1c.paralell.linearised.representative.0.pdf Graphic file (type pdf)
 <use images/1c.paralell.linearised.representative.0.pdf>
-Package pdftex.def Info: images/1c.paralell.linearised.representative.0.pdf  used on input line 210.
+Package pdftex.def Info: images/1c.paralell.linearised.representative.0.pdf  used on input line 196.
 (pdftex.def)             Requested size: 127.1981pt x 127.20006pt.
 
 
 [5 <./images/1a.paralell.original.0.pdf> <./images/1b.paralell.linearised.0.pdf> <./images/1c.paralell.linearised.representative.0.pdf>]
-<images/2a.paralell.original.pdf, id=321, 292.69351pt x 313.709pt>
+<images/2a.paralell.original.pdf, id=320, 292.69351pt x 313.709pt>
 File: images/2a.paralell.original.pdf Graphic file (type pdf)
 <use images/2a.paralell.original.pdf>
-Package pdftex.def Info: images/2a.paralell.original.pdf  used on input line 247.
+Package pdftex.def Info: images/2a.paralell.original.pdf  used on input line 233.
 (pdftex.def)             Requested size: 131.17076pt x 140.58853pt.
-<images/2b.paralell.linearised.representative.0.pdf, id=322, 292.69351pt x 292.69351pt>
+<images/2b.paralell.linearised.representative.0.pdf, id=321, 292.69351pt x 292.69351pt>
 File: images/2b.paralell.linearised.representative.0.pdf Graphic file (type pdf)
 <use images/2b.paralell.linearised.representative.0.pdf>
-Package pdftex.def Info: images/2b.paralell.linearised.representative.0.pdf  used on input line 253.
+Package pdftex.def Info: images/2b.paralell.linearised.representative.0.pdf  used on input line 239.
 (pdftex.def)             Requested size: 95.39857pt x 95.3967pt.
-<images/2b.paralell.linearised.representative.1.pdf, id=323, 292.69351pt x 292.69351pt>
+<images/2b.paralell.linearised.representative.1.pdf, id=322, 292.69351pt x 292.69351pt>
 File: images/2b.paralell.linearised.representative.1.pdf Graphic file (type pdf)
 <use images/2b.paralell.linearised.representative.1.pdf>
-Package pdftex.def Info: images/2b.paralell.linearised.representative.1.pdf  used on input line 257.
+Package pdftex.def Info: images/2b.paralell.linearised.representative.1.pdf  used on input line 243.
 (pdftex.def)             Requested size: 95.39857pt x 95.3967pt.
-<images/2c.paralell.linearised.representative.pdf, id=324, 313.40186pt x 292.69351pt>
+<images/2c.paralell.linearised.representative.pdf, id=323, 313.40186pt x 292.69351pt>
 File: images/2c.paralell.linearised.representative.pdf Graphic file (type pdf)
 <use images/2c.paralell.linearised.representative.pdf>
-Package pdftex.def Info: images/2c.paralell.linearised.representative.pdf  used on input line 264.
+Package pdftex.def Info: images/2c.paralell.linearised.representative.pdf  used on input line 250.
 (pdftex.def)             Requested size: 155.01889pt x 144.77878pt.
-<images/2d.paralell.linearised.representative.pdf, id=325, 310.75847pt x 292.69351pt>
+<images/2d.paralell.linearised.representative.pdf, id=324, 310.75847pt x 292.69351pt>
 File: images/2d.paralell.linearised.representative.pdf Graphic file (type pdf)
 <use images/2d.paralell.linearised.representative.pdf>
-Package pdftex.def Info: images/2d.paralell.linearised.representative.pdf  used on input line 268.
+Package pdftex.def Info: images/2d.paralell.linearised.representative.pdf  used on input line 254.
 (pdftex.def)             Requested size: 155.01889pt x 146.00696pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -485,17 +481,17 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 [6 <./images/2a.paralell.original.pdf> <./images/2b.paralell.linearised.representative.0.pdf> <./images/2b.paralell.linearised.representative.1.pdf> <./images/2c.paralell.linearised.representative.pdf> <./images/2d.paralell.linearised.representative.pdf>]
 
 [7]
-Overfull \hbox (29.98387pt too wide) in paragraph at lines 340--357
+Overfull \hbox (31.65392pt too wide) in paragraph at lines 326--343
  [] 
  []
 
 
-Overfull \hbox (48.33409pt too wide) in paragraph at lines 364--381
+Overfull \hbox (48.33409pt too wide) in paragraph at lines 350--367
  [] 
  []
 
 
-Overfull \hbox (48.33409pt too wide) in paragraph at lines 388--405
+Overfull \hbox (48.33409pt too wide) in paragraph at lines 374--391
  [] 
  []
 
@@ -503,7 +499,7 @@ Overfull \hbox (48.33409pt too wide) in paragraph at lines 388--405
 
 [8]
 
-[9] (c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.bbl
+[9] (c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.bbl
 
 [10]
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 181.
@@ -540,31 +536,31 @@ Underfull \hbox (badness 1314) in paragraph at lines 175--182
 [14]
 
 [15]
-<images/appendix/2a.broken.s_curve.original.pdf, id=540, 292.69351pt x 313.71013pt>
+<images/appendix/2a.broken.s_curve.original.pdf, id=539, 292.69351pt x 313.71013pt>
 File: images/appendix/2a.broken.s_curve.original.pdf Graphic file (type pdf)
 <use images/appendix/2a.broken.s_curve.original.pdf>
-Package pdftex.def Info: images/appendix/2a.broken.s_curve.original.pdf  used on input line 687.
+Package pdftex.def Info: images/appendix/2a.broken.s_curve.original.pdf  used on input line 673.
 (pdftex.def)             Requested size: 99.37125pt x 106.50685pt.
-<images/appendix/2a.parallel.swiss.original.pdf, id=541, 352.26268pt x 292.69351pt>
+<images/appendix/2a.parallel.swiss.original.pdf, id=540, 352.26268pt x 292.69351pt>
 File: images/appendix/2a.parallel.swiss.original.pdf Graphic file (type pdf)
 <use images/appendix/2a.parallel.swiss.original.pdf>
-Package pdftex.def Info: images/appendix/2a.parallel.swiss.original.pdf  used on input line 693.
+Package pdftex.def Info: images/appendix/2a.parallel.swiss.original.pdf  used on input line 679.
 (pdftex.def)             Requested size: 99.37125pt x 82.56548pt.
-<images/appendix/2a.two.swiss.original.pdf, id=542, 296.86725pt x 292.69351pt>
+<images/appendix/2a.two.swiss.original.pdf, id=541, 296.86725pt x 292.69351pt>
 File: images/appendix/2a.two.swiss.original.pdf Graphic file (type pdf)
 <use images/appendix/2a.two.swiss.original.pdf>
-Package pdftex.def Info: images/appendix/2a.two.swiss.original.pdf  used on input line 699.
+Package pdftex.def Info: images/appendix/2a.two.swiss.original.pdf  used on input line 685.
 (pdftex.def)             Requested size: 99.37125pt x 97.97365pt.
-<images/appendix/2a.four.moons.original.pdf, id=543, 292.69351pt x 315.47304pt>
+<images/appendix/2a.four.moons.original.pdf, id=542, 292.69351pt x 315.47304pt>
 File: images/appendix/2a.four.moons.original.pdf Graphic file (type pdf)
 <use images/appendix/2a.four.moons.original.pdf>
-Package pdftex.def Info: images/appendix/2a.four.moons.original.pdf  used on input line 705.
+Package pdftex.def Info: images/appendix/2a.four.moons.original.pdf  used on input line 691.
 (pdftex.def)             Requested size: 99.37125pt x 107.10536pt.
 
 
 [16] Excluding 'comment' comment.
 
-[17 <./images/appendix/2a.broken.s_curve.original.pdf> <./images/appendix/2a.parallel.swiss.original.pdf> <./images/appendix/2a.two.swiss.original.pdf> <./images/appendix/2a.four.moons.original.pdf>] (c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.aux)
+[17 <./images/appendix/2a.broken.s_curve.original.pdf> <./images/appendix/2a.parallel.swiss.original.pdf> <./images/appendix/2a.two.swiss.original.pdf> <./images/appendix/2a.four.moons.original.pdf>] (c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-09-02>
@@ -577,17 +573,17 @@ Package rerunfilecheck Info: File `iclr2026_conference.out' has not changed.
 (rerunfilecheck)             Checksum: 29D8253BF99A4B239C4DFE3FF46D4462;3585.
  ) 
 Here is how much of TeX's memory you used:
- 13708 strings out of 468130
- 210438 string characters out of 5440706
- 662154 words of memory out of 5000000
+ 13707 strings out of 468130
+ 210652 string characters out of 5440706
+ 656711 words of memory out of 5000000
  41943 multiletter control sequences out of 15000+600000
- 657205 words of font info for 103 fonts, out of 8000000 for 9000
+ 656108 words of font info for 102 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,16n,79p,1457b,633s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on c:\Users\jar\OneDrive-UL\IST\5th_year\52_Dissertation\iclr2026\out\iclr2026_conference.pdf (17 pages, 719451 bytes).
+ 75i,16n,79p,1467b,633s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on c:\Users\jar\OneDrive-UL\IST\5th_year\MVU-DM\1.Literature\3.ICLR2026\tex\out\iclr2026_conference.pdf (17 pages, 708936 bytes).
 PDF statistics:
- 756 PDF objects out of 1000 (max. 8388607)
+ 751 PDF objects out of 1000 (max. 8388607)
  183 named destinations out of 1000 (max. 500000)
  261 words of extra memory for PDF output out of 10000 (max. 10000000)
 

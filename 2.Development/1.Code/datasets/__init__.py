@@ -105,6 +105,11 @@ datasets = {
         "func": natural.inat,
         "natural": True,
     },
+    "usps": {
+        "func": natural.usps,
+        "natural": True,
+        "MLE": 10,
+    },
 
 
     "parallel.swiss": {
@@ -124,7 +129,7 @@ datasets = {
     },
     "two.swiss": {
         "func": swiss.two,
-        "intrinsic": 2, #3 # TODO: confirm
+        "intrinsic": 2,
         "MLE": 2,
     },
 

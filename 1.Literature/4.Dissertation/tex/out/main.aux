@@ -32,7 +32,6 @@
 \acronymused{MVU}
 \acronymused{MVU}
 \acronymused{MVU-DM}
-\acronymused{MVU}
 \acronymused{MVU-DM}
 \@writefile{@@@}{\chapterbegin }
 \AC@undonewlabel{acro:PCA}
@@ -50,14 +49,11 @@
 \newlabel{acro:MVU-DM@cref}{{}{[i][5][]v}{}{}{}}
 \acronymused{MVU-DM}
 \acronymused{MVU}
-\acronymused{MVU}
-\acronymused{MVU-DM}
-\acronymused{MVU}
 \acronymused{MVU-DM}
 \@writefile{@@@}{\chapterbegin }
 \@writefile{@@@}{\chapterbegin }
 \newacro{DR}[\AC@hyperlink{DR}{DR}]{Dimensionality Reduction}
-\newacro{NLDR}[\AC@hyperlink{NLDR}{NLDR}]{Non-Linear Dimensionality Reduction}
+\newacro{NLDR}[\AC@hyperlink{NLDR}{NLDR}]{NonLinear Dimensionality Reduction}
 \newacro{NN}[\AC@hyperlink{NN}{NN}]{Nearest Neighbor}
 \newacro{EVD}[\AC@hyperlink{EVD}{EVD}]{Eigenvalue Decomposition}
 \newacro{LP}[\AC@hyperlink{LP}{LP}]{Linear Programming}
@@ -74,6 +70,8 @@
 \newacro{LTSA}[\AC@hyperlink{LTSA}{LTSA}]{Local Tangent Space Alignment}
 \newacro{t-SNE}[\AC@hyperlink{t-SNE}{t-SNE}]{t-distributed Stochastic Neighbor Embedding}
 \newacro{MVU}[\AC@hyperlink{MVU}{MVU}]{Maximum Variance Unfolding}
+\newacro{SOM}[\AC@hyperlink{SOM}{SOM}]{Self-Organizing Map}
+\newacro{UMAP}[\AC@hyperlink{UMAP}{UMAP}]{Uniform Manifold Approximation and Projection}
 \newacro{C-MVU}[\AC@hyperlink{C-MVU}{C-MVU}]{Colored Maximum Variance Unfolding}
 \newacro{L-MVU}[\AC@hyperlink{L-MVU}{L-MVU}]{Landmark Maximum Variance Unfolding}
 \newacro{ENG}[\AC@hyperlink{ENG}{ENG}]{Enhanced Neighborhood Graph}
@@ -216,7 +214,7 @@
 \acronymused{PCA}
 \citation{isomap}
 \@writefile{toc}{\contentsline {paragraph}{\numberline {A~--}Observations}{10}{paragraph.2.2.1.2.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}Non-Linear Methods}{10}{subsection.2.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}NonLinear Methods}{10}{subsection.2.2.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.2.A}Isometric Mapping (Isomap)}{10}{subsubsection.2.2.2.1}\protected@file@percent }
 \acronymused{Isomap}
 \acronymused{Isomap}
@@ -298,35 +296,54 @@
 \acronymused{KPCA}
 \acronymused{SDP}
 \citation{cube}
-\citation{nystrom}
+\citation{som}
+\citation{umap}
+\citation{umap}
 \acronymused{EVD}
 \acronymused{MVU}
 \@writefile{toc}{\contentsline {section}{\numberline {2.3}Related Work}{17}{section.2.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.1}Out-of-sample Extension}{17}{subsection.2.3.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.1.A}Nystrom Method}{17}{subsubsection.2.3.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.1}Non-spectral Methods}{17}{subsection.2.3.1}\protected@file@percent }
+\acronymused{t-SNE}
+\AC@undonewlabel{acro:SOM}
+\newlabel{acro:SOM}{{2.3.1}{17}{Non-spectral Methods}{section*.28}{}}
+\newlabel{acro:SOM@cref}{{[subsection][1][2,3]2.3.1}{[1][17][]17}{}{}{}}
+\acronymused{SOM}
+\AC@undonewlabel{acro:UMAP}
+\newlabel{acro:UMAP}{{2.3.1}{17}{Non-spectral Methods}{section*.29}{}}
+\newlabel{acro:UMAP@cref}{{[subsection][1][2,3]2.3.1}{[1][17][]17}{}{}{}}
+\acronymused{UMAP}
+\acronymused{SOM}
+\acronymused{UMAP}
+\acronymused{UMAP}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.2}Out-of-sample Extension}{17}{subsection.2.3.2}\protected@file@percent }
+\citation{nystrom}
 \citation{landmark-general}
 \citation{landmark-mvu}
 \citation{landmark-isomap}
 \citation{landmark-lle}
-\citation{landmark-mvu}
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.1.B}Landmark Extension}{18}{subsubsection.2.3.1.2}\protected@file@percent }
-\citation{eng}
-\AC@undonewlabel{acro:L-MVU}
-\newlabel{acro:L-MVU}{{2.3.1.B}{19}{Landmark Extension}{section*.28}{}}
-\newlabel{acro:L-MVU@cref}{{[subsubsection][2][2,3,1]2.3.1.B}{[1][18][]19}{}{}{}}
-\acronymused{L-MVU}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.2.A}Nystrom Method}{18}{subsubsection.2.3.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.3.2.B}Landmark Extension}{18}{subsubsection.2.3.2.2}\protected@file@percent }
 \acronymused{MVU}
+\acronymused{Isomap}
+\acronymused{LLE}
+\citation{landmark-mvu}
+\AC@undonewlabel{acro:L-MVU}
+\newlabel{acro:L-MVU}{{2.3.2.B}{19}{Landmark Extension}{section*.30}{}}
+\newlabel{acro:L-MVU@cref}{{[subsubsection][2][2,3,2]2.3.2.B}{[1][19][]19}{}{}{}}
+\acronymused{L-MVU}
+\citation{eng}
 \citation{mle}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.2}Enhanced Neighbourhood Graph}{20}{subsection.2.3.2}\protected@file@percent }
-\acronymused{ENG}
+\acronymused{MVU}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.3}Enhanced Neighbourhood Graph}{20}{subsection.2.3.3}\protected@file@percent }
 \acronymused{ENG}
 \acronymused{ENG}
 \acronymused{ENG}
 \citation{colored-mvu}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.3}Colored Maximum Variance Unfolding (C-MVU)}{21}{subsection.2.3.3}\protected@file@percent }
+\acronymused{ENG}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.4}Colored Maximum Variance Unfolding (C-MVU)}{22}{subsection.2.3.4}\protected@file@percent }
 \AC@undonewlabel{acro:C-MVU}
-\newlabel{acro:C-MVU}{{2.3.3}{21}{Colored Maximum Variance Unfolding (C-MVU)}{section*.29}{}}
-\newlabel{acro:C-MVU@cref}{{[subsection][3][2,3]2.3.3}{[1][21][]21}{}{}{}}
+\newlabel{acro:C-MVU}{{2.3.4}{22}{Colored Maximum Variance Unfolding (C-MVU)}{section*.31}{}}
+\newlabel{acro:C-MVU@cref}{{[subsection][4][2,3]2.3.4}{[1][21][]22}{}{}{}}
 \acronymused{C-MVU}
 \acronymused{MVU}
 \acronymused{C-MVU}
@@ -381,31 +398,31 @@
 \newlabel{fig:component_hull}{{3.1(c)}{26}{Subfigure 3 3.1(c)}{subfigure.3.1.3}{}}
 \newlabel{fig:component_hull@cref}{{[subfigure][3][3,1]3.1(c)}{[1][26][]26}{}{}{}}
 \newlabel{sub@fig:component_hull}{{(c)}{26}{Subfigure 3 3.1(c)\relax }{subfigure.3.1.3}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {3.1}{\ignorespaces Linearization of a single component}}{26}{figure.caption.31}\protected@file@percent }
-\newlabel{fig:component_linearization}{{3.1}{26}{Linearization of a single component}{figure.caption.31}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3.1}{\ignorespaces Linearization of a single component}}{26}{figure.caption.33}\protected@file@percent }
+\newlabel{fig:component_linearization}{{3.1}{26}{Linearization of a single component}{figure.caption.33}{}}
 \newlabel{fig:component_linearization@cref}{{[figure][1][3]3.1}{[1][26][]26}{}{}{}}
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Original component in $\mathbb {R}^3$}}}{26}{figure.caption.31}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Linearized component in $\mathbb {R}^2$}}}{26}{figure.caption.31}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Representative component}}}{26}{figure.caption.31}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.2}Global Stage}{26}{subsection.3.1.2}\protected@file@percent }
-\acronymused{MVU-DM}
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Original component in $\mathbb {R}^3$}}}{26}{figure.caption.33}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Linearized component in $\mathbb {R}^2$}}}{26}{figure.caption.33}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Representative component}}}{26}{figure.caption.33}\protected@file@percent }
 \newlabel{fig:dataset_original}{{3.2(a)}{27}{Subfigure 3 3.2(a)}{subfigure.3.2.1}{}}
 \newlabel{fig:dataset_original@cref}{{[subfigure][1][3,2]3.2(a)}{[1][26][]27}{}{}{}}
 \newlabel{sub@fig:dataset_original}{{(a)}{27}{Subfigure 3 3.2(a)\relax }{subfigure.3.2.1}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {3.2}{\ignorespaces Linearization and representative points computation}}{27}{figure.caption.32}\protected@file@percent }
-\newlabel{fig:intra-component_linearization}{{3.2}{27}{Linearization and representative points computation}{figure.caption.32}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3.2}{\ignorespaces Linearization and representative points computation}}{27}{figure.caption.34}\protected@file@percent }
+\newlabel{fig:intra-component_linearization}{{3.2}{27}{Linearization and representative points computation}{figure.caption.34}{}}
 \newlabel{fig:intra-component_linearization@cref}{{[figure][2][3]3.2}{[1][26][]27}{}{}{}}
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Original dataset in $\mathbb {R}^3$}}}{27}{figure.caption.32}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {First component linearization}}}{27}{figure.caption.32}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Second component linearization}}}{27}{figure.caption.32}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Original dataset in $\mathbb {R}^3$}}}{27}{figure.caption.34}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {First component linearization}}}{27}{figure.caption.34}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Second component linearization}}}{27}{figure.caption.34}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.2}Global Stage}{27}{subsection.3.1.2}\protected@file@percent }
+\acronymused{MVU-DM}
 \acronymused{ENG}
 \acronymused{MVU}
-\@writefile{lof}{\contentsline {figure}{\numberline {3.3}{\ignorespaces Linearization the global structure and final embedding}}{28}{figure.caption.33}\protected@file@percent }
-\newlabel{fig:inter-component_linearization}{{3.3}{28}{Linearization the global structure and final embedding}{figure.caption.33}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3.3}{\ignorespaces Linearization the global structure and final embedding}}{28}{figure.caption.35}\protected@file@percent }
+\newlabel{fig:inter-component_linearization}{{3.3}{28}{Linearization the global structure and final embedding}{figure.caption.35}{}}
 \newlabel{fig:inter-component_linearization@cref}{{[figure][3][3]3.3}{[1][28][]28}{}{}{}}
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Global representation of a component}}}{28}{figure.caption.33}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Global dataset linearized}}}{28}{figure.caption.33}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Final dataset}}}{28}{figure.caption.33}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Global representation of a component}}}{28}{figure.caption.35}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Global dataset linearized}}}{28}{figure.caption.35}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Final dataset}}}{28}{figure.caption.35}\protected@file@percent }
 \citation{isomap}
 \citation{isomap,eng}
 \citation{lle}
@@ -449,30 +466,30 @@
 \newlabel{fig:fm}{{4.1(d)}{30}{Subfigure 4 4.1(d)}{subfigure.4.1.4}{}}
 \newlabel{fig:fm@cref}{{[subfigure][4][4,1]4.1(d)}{[1][30][]30}{}{}{}}
 \newlabel{sub@fig:fm}{{(d)}{30}{Subfigure 4 4.1(d)\relax }{subfigure.4.1.4}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {4.1}{\ignorespaces Artificial datasets used in the experiments: (a) \ac {BSC}, (b) \ac {SR1}, (c) \ac {SR2}, and (d) \ac {FM}.}}{30}{figure.caption.38}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4.1}{\ignorespaces Artificial datasets used in the experiments: (a) \ac {BSC}, (b) \ac {SR1}, (c) \ac {SR2}, and (d) \ac {FM}.}}{30}{figure.caption.40}\protected@file@percent }
 \acronymused{BSC}
 \acronymused{SR1}
 \acronymused{SR2}
 \acronymused{FM}
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Broken S-curve}}}{30}{figure.caption.38}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Arbitrary Swiss Rolls}}}{30}{figure.caption.38}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Parallel Swiss Rolls}}}{30}{figure.caption.38}\protected@file@percent }
-\@writefile{lof}{\contentsline {subfigure}{\numberline{(d)}{\ignorespaces {Four Moons}}}{30}{figure.caption.38}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Broken S-curve}}}{30}{figure.caption.40}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Arbitrary Swiss Rolls}}}{30}{figure.caption.40}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Parallel Swiss Rolls}}}{30}{figure.caption.40}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(d)}{\ignorespaces {Four Moons}}}{30}{figure.caption.40}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4.1}Datasets}{30}{section.4.1}\protected@file@percent }
 \AC@undonewlabel{acro:BSC}
-\newlabel{acro:BSC}{{1}{30}{Datasets}{section*.34}{}}
+\newlabel{acro:BSC}{{1}{30}{Datasets}{section*.36}{}}
 \newlabel{acro:BSC@cref}{{[enumi][1][]1}{[1][29][]30}{}{}{}}
 \acronymused{BSC}
 \AC@undonewlabel{acro:SR1}
-\newlabel{acro:SR1}{{2}{30}{Datasets}{section*.35}{}}
+\newlabel{acro:SR1}{{2}{30}{Datasets}{section*.37}{}}
 \newlabel{acro:SR1@cref}{{[enumi][2][]2}{[1][29][]30}{}{}{}}
 \acronymused{SR1}
 \AC@undonewlabel{acro:SR2}
-\newlabel{acro:SR2}{{3}{30}{Datasets}{section*.36}{}}
+\newlabel{acro:SR2}{{3}{30}{Datasets}{section*.38}{}}
 \newlabel{acro:SR2@cref}{{[enumi][3][]3}{[1][29][]30}{}{}{}}
 \acronymused{SR2}
 \AC@undonewlabel{acro:FM}
-\newlabel{acro:FM}{{4}{30}{Datasets}{section*.37}{}}
+\newlabel{acro:FM}{{4}{30}{Datasets}{section*.39}{}}
 \newlabel{acro:FM@cref}{{[enumi][4][]4}{[1][29][]30}{}{}{}}
 \acronymused{FM}
 \acronymused{BSC}
@@ -482,15 +499,15 @@
 \acronymused{SR2}
 \acronymused{FM}
 \AC@undonewlabel{acro:COIL20}
-\newlabel{acro:COIL20}{{1}{31}{Datasets}{section*.39}{}}
+\newlabel{acro:COIL20}{{1}{31}{Datasets}{section*.41}{}}
 \newlabel{acro:COIL20@cref}{{[enumi][1][]1}{[1][31][]31}{}{}{}}
 \acronymused{COIL20}
 \AC@undonewlabel{acro:ORL}
-\newlabel{acro:ORL}{{2}{31}{Datasets}{section*.40}{}}
+\newlabel{acro:ORL}{{2}{31}{Datasets}{section*.42}{}}
 \newlabel{acro:ORL@cref}{{[enumi][2][]2}{[1][31][]31}{}{}{}}
 \acronymused{ORL}
 \AC@undonewlabel{acro:MIT-CBCL}
-\newlabel{acro:MIT-CBCL}{{3}{31}{Datasets}{section*.41}{}}
+\newlabel{acro:MIT-CBCL}{{3}{31}{Datasets}{section*.43}{}}
 \newlabel{acro:MIT-CBCL@cref}{{[enumi][3][]3}{[1][31][]31}{}{}{}}
 \acronymused{MIT-CBCL}
 \@writefile{toc}{\contentsline {section}{\numberline {4.2}Metrics}{31}{section.4.2}\protected@file@percent }
@@ -498,30 +515,30 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}Trustworthiness}{32}{subsection.4.2.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.2.3}Continuity}{32}{subsection.4.2.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4.3}Results and Discussion}{32}{section.4.3}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {4.1}{\ignorespaces 1-NN results (Smaller values are better)}}{33}{table.caption.42}\protected@file@percent }
-\newlabel{tab:1NN}{{4.1}{33}{1-NN results (Smaller values are better)}{table.caption.42}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4.1}{\ignorespaces 1-NN results (Smaller values are better)}}{33}{table.caption.44}\protected@file@percent }
+\newlabel{tab:1NN}{{4.1}{33}{1-NN results (Smaller values are better)}{table.caption.44}{}}
 \newlabel{tab:1NN@cref}{{[table][1][4]4.1}{[1][32][]33}{}{}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {4.2}{\ignorespaces Trustworthiness results (Larger values are better)}}{33}{table.caption.43}\protected@file@percent }
-\newlabel{tab:trustworthiness}{{4.2}{33}{Trustworthiness results (Larger values are better)}{table.caption.43}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4.2}{\ignorespaces Trustworthiness results (Larger values are better)}}{33}{table.caption.45}\protected@file@percent }
+\newlabel{tab:trustworthiness}{{4.2}{33}{Trustworthiness results (Larger values are better)}{table.caption.45}{}}
 \newlabel{tab:trustworthiness@cref}{{[table][2][4]4.2}{[1][32][]33}{}{}{}}
 \acronymused{KPCA}
 \acronymused{PCA}
 \acronymused{ENG}
-\@writefile{lot}{\contentsline {table}{\numberline {4.3}{\ignorespaces Continuity results (Larger values are better)}}{34}{table.caption.44}\protected@file@percent }
-\newlabel{tab:continuity}{{4.3}{34}{Continuity results (Larger values are better)}{table.caption.44}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4.3}{\ignorespaces Continuity results (Larger values are better)}}{34}{table.caption.46}\protected@file@percent }
+\newlabel{tab:continuity}{{4.3}{34}{Continuity results (Larger values are better)}{table.caption.46}{}}
 \newlabel{tab:continuity@cref}{{[table][3][4]4.3}{[1][32][]34}{}{}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {4.4}{\ignorespaces Time speedup of MVU-DM compared to MVU for different values of $k$}}{34}{table.caption.45}\protected@file@percent }
-\newlabel{tab:speedup}{{4.4}{34}{Time speedup of MVU-DM compared to MVU for different values of $k$}{table.caption.45}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4.4}{\ignorespaces Time speedup of MVU-DM compared to MVU for different values of $k$}}{34}{table.caption.47}\protected@file@percent }
+\newlabel{tab:speedup}{{4.4}{34}{Time speedup of MVU-DM compared to MVU for different values of $k$}{table.caption.47}{}}
 \newlabel{tab:speedup@cref}{{[table][4][4]4.4}{[1][34][]34}{}{}{}}
 \acronymused{MVU}
 \acronymused{MVU-DM}
 \acronymused{MVU-DM}
 \acronymused{MVU}
 \acronymused{MVU}
+\citation{adaptive}
 \acronymused{MVU}
 \acronymused{MVU-DM}
 \acronymused{MVU}
-\citation{adaptive}
 \acronymused{MVU-DM}
 \@writefile{toc}{\contentsline {chapter}{\numberline {5}Conclusion}{37}{chapter.5}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
@@ -531,6 +548,25 @@
 \@writefile{lot}{\contentsline {xchapter}{Conclusion}{37}{chapter.5}\protected@file@percent }
 \newlabel{chap:Conclusion}{{5}{37}{Conclusion}{chapter.5}{}}
 \newlabel{chap:Conclusion@cref}{{[chapter][5][]5}{[1][37][]37}{}{}{}}
+\acronymused{MVU-DM}
+\acronymused{MVU}
+\acronymused{MVU}
+\acronymused{MVU-DM}
+\acronymused{MVU}
+\acronymused{MVU-DM}
+\acronymused{Isomap}
+\acronymused{LLE}
+\acronymused{HLLE}
+\acronymused{LE}
+\acronymused{LTSA}
+\AC@undonewlabel{acro:T-SNE}
+\newlabel{acro:T-SNE}{{5}{37}{Conclusion}{section*.48}{}}
+\newlabel{acro:T-SNE@cref}{{[chapter][5][]5}{[1][37][]37}{}{}{}}
+\acronymused{T-SNE}
+\AC@undonewlabel{acro:K-PCA}
+\newlabel{acro:K-PCA}{{5}{37}{Conclusion}{section*.49}{}}
+\newlabel{acro:K-PCA@cref}{{[chapter][5][]5}{[1][37][]37}{}{}{}}
+\acronymused{K-PCA}
 \bibstyle{IEEEtran}
 \bibdata{Bibliography/Bibliography}
 \bibcite{pca}{1}
@@ -548,18 +584,20 @@
 \@writefile{@@@}{\chapterbegin }
 \bibcite{t-sne}{13}
 \bibcite{kpca}{14}
-\bibcite{nystrom}{15}
-\bibcite{landmark-general}{16}
-\bibcite{landmark-mvu}{17}
-\bibcite{landmark-isomap}{18}
-\bibcite{landmark-lle}{19}
-\bibcite{mle}{20}
-\bibcite{colored-mvu}{21}
-\bibcite{comparison}{22}
-\bibcite{python}{23}
-\bibcite{scikit-learn}{24}
-\bibcite{matlab.python}{25}
-\bibcite{adaptive}{26}
+\bibcite{som}{15}
+\bibcite{umap}{16}
+\bibcite{nystrom}{17}
+\bibcite{landmark-general}{18}
+\bibcite{landmark-mvu}{19}
+\bibcite{landmark-isomap}{20}
+\bibcite{landmark-lle}{21}
+\bibcite{mle}{22}
+\bibcite{colored-mvu}{23}
+\bibcite{comparison}{24}
+\bibcite{python}{25}
+\bibcite{scikit-learn}{26}
+\bibcite{matlab.python}{27}
+\bibcite{adaptive}{28}
 \@writefile{toc}{\contentsline {chapter}{\numberline {A}Appendix}{43}{appendix.A}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
@@ -571,6 +609,7 @@
 \@writefile{toc}{\contentsline {section}{\numberline {A.1}Convex MVU}{43}{section.A.1}\protected@file@percent }
 \newlabel{app:convex-mvu}{{A.1}{43}{Convex MVU}{section.A.1}{}}
 \newlabel{app:convex-mvu@cref}{{[section][1][1]A.1}{[1][43][]43}{}{}{}}
+\acronymused{MVU}
 \newlabel{eq-app:mvu-isometry-orig}{{A.2}{43}{Convex MVU}{equation.A.2}{}}
 \newlabel{eq-app:mvu-isometry-orig@cref}{{[equation][2][1]A.2}{[1][43][]43}{}{}{}}
 \newlabel{eq-app:mvu-zerocenter}{{A.3}{43}{Convex MVU}{equation.A.3}{}}

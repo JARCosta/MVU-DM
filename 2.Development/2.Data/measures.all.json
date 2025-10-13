@@ -1841,7 +1841,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9948,
                 "C": 0.9981,
-                "time": 1.668256,
+                "time": 1.035224,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1852,7 +1852,7 @@
                 "1-NN": 0.03889,
                 "T": 0.994,
                 "C": 0.9979,
-                "time": 1.58134,
+                "time": 1.058405,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1863,7 +1863,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9935,
                 "C": 0.9976,
-                "time": 1.734946,
+                "time": 1.028707,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1874,7 +1874,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9929,
                 "C": 0.9973,
-                "time": 1.894163,
+                "time": 1.10244,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1885,7 +1885,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9924,
                 "C": 0.997,
-                "time": 1.81029,
+                "time": 1.036063,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1896,7 +1896,7 @@
                 "1-NN": 0.03889,
                 "T": 0.992,
                 "C": 0.9968,
-                "time": 1.823115,
+                "time": 1.146953,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1907,7 +1907,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9914,
                 "C": 0.9966,
-                "time": 1.849808,
+                "time": 1.137774,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1918,7 +1918,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9908,
                 "C": 0.9965,
-                "time": 1.885261,
+                "time": 1.933818,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1929,7 +1929,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9903,
                 "C": 0.9963,
-                "time": 1.791561,
+                "time": 1.471634,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1940,7 +1940,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9898,
                 "C": 0.9962,
-                "time": 1.752691,
+                "time": 1.717259,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -1951,7 +1951,7 @@
                 "1-NN": 0.03889,
                 "T": 0.9892,
                 "C": 0.996,
-                "time": 1.946027,
+                "time": 1.559685,
                 "status": null,
                 "restricted": 772,
                 "artificial_connected": null
@@ -3800,7 +3800,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9942,
                 "C": 0.9952,
-                "time": 0.182065,
+                "time": 0.170433,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3811,7 +3811,7 @@
                 "1-NN": 0.0475,
                 "T": 0.993,
                 "C": 0.9945,
-                "time": 0.21266,
+                "time": 0.168932,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3822,7 +3822,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9915,
                 "C": 0.9938,
-                "time": 0.199998,
+                "time": 0.167177,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3833,7 +3833,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9907,
                 "C": 0.9932,
-                "time": 0.197033,
+                "time": 0.151243,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3844,7 +3844,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9898,
                 "C": 0.9926,
-                "time": 0.202992,
+                "time": 0.150806,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3855,7 +3855,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9891,
                 "C": 0.9921,
-                "time": 0.201294,
+                "time": 0.194084,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3866,7 +3866,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9887,
                 "C": 0.9916,
-                "time": 0.208216,
+                "time": 0.130021,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3877,7 +3877,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9882,
                 "C": 0.991,
-                "time": 0.199071,
+                "time": 0.177364,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3888,7 +3888,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9879,
                 "C": 0.9906,
-                "time": 0.170101,
+                "time": 0.154141,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3899,7 +3899,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9876,
                 "C": 0.9902,
-                "time": 0.196077,
+                "time": 0.165728,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -3910,7 +3910,7 @@
                 "1-NN": 0.0475,
                 "T": 0.9872,
                 "C": 0.9898,
-                "time": 0.177937,
+                "time": 0.160836,
                 "status": null,
                 "restricted": 356,
                 "artificial_connected": null
@@ -5751,6 +5751,129 @@
                 "restricted": null,
                 "artificial_connected": null
             }
+        },
+        "pca": {
+            "5": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.941,
+                "C": 0.9977,
+                "time": 1.347518,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9411,
+                "C": 0.9975,
+                "time": 1.302581,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9405,
+                "C": 0.9972,
+                "time": 1.316925,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9402,
+                "C": 0.9969,
+                "time": 1.317253,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9404,
+                "C": 0.9966,
+                "time": 1.307731,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9406,
+                "C": 0.9964,
+                "time": 1.427548,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9408,
+                "C": 0.9961,
+                "time": 1.435309,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9409,
+                "C": 0.9959,
+                "time": 1.439994,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9413,
+                "C": 0.9956,
+                "time": 1.447319,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9413,
+                "C": 0.9954,
+                "time": 1.364889,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.318,
+                "T": 0.9415,
+                "C": 0.9951,
+                "time": 1.427546,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            }
         }
     },
     "broken.s_curve": {
@@ -7587,6 +7710,129 @@
                 "restricted": 7,
                 "artificial_connected": true
             }
+        },
+        "pca": {
+            "5": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9189,
+                "C": 0.9893,
+                "time": 1.426102,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9198,
+                "C": 0.9885,
+                "time": 1.230661,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9203,
+                "C": 0.9878,
+                "time": 1.231991,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9208,
+                "C": 0.9872,
+                "time": 1.321949,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9208,
+                "C": 0.9866,
+                "time": 1.233486,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9214,
+                "C": 0.9861,
+                "time": 1.500527,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9218,
+                "C": 0.9856,
+                "time": 1.296618,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9223,
+                "C": 0.9851,
+                "time": 1.434035,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9229,
+                "C": 0.9847,
+                "time": 1.348629,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.923,
+                "C": 0.9843,
+                "time": 1.303718,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.5,
+                "T": 0.9232,
+                "C": 0.984,
+                "time": 1.307421,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            }
         }
     },
     "two.swiss": {
@@ -9324,6 +9570,129 @@
                 "restricted": 5,
                 "artificial_connected": true
             }
+        },
+        "pca": {
+            "5": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9396,
+                "C": 0.9979,
+                "time": 1.447407,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9401,
+                "C": 0.9976,
+                "time": 1.411302,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.94,
+                "C": 0.9973,
+                "time": 1.480505,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9398,
+                "C": 0.9971,
+                "time": 1.394268,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9397,
+                "C": 0.9968,
+                "time": 1.406223,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9394,
+                "C": 0.9966,
+                "time": 1.392854,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9396,
+                "C": 0.9963,
+                "time": 1.402892,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9395,
+                "C": 0.996,
+                "time": 1.429125,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9392,
+                "C": 0.9958,
+                "time": 1.421369,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9393,
+                "C": 0.9956,
+                "time": 1.479147,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.2755,
+                "T": 0.9394,
+                "C": 0.9953,
+                "time": 1.478553,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            }
         }
     },
     "mit-cbcl": {
@@ -11037,6 +11406,129 @@
                 "restricted": 15,
                 "artificial_connected": true
             }
+        },
+        "pca": {
+            "5": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9993,
+                "C": 0.9993,
+                "time": 2.480521,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9993,
+                "C": 0.9993,
+                "time": 2.689067,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9992,
+                "C": 0.9992,
+                "time": 2.577212,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9992,
+                "C": 0.9991,
+                "time": 2.484714,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9991,
+                "C": 0.9991,
+                "time": 2.718072,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9991,
+                "C": 0.9991,
+                "time": 2.470833,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.999,
+                "C": 0.999,
+                "time": 2.538406,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.999,
+                "C": 0.999,
+                "time": 2.651297,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9989,
+                "C": 0.999,
+                "time": 2.801172,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9989,
+                "C": 0.9989,
+                "time": 2.508538,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 2059,
+                "#dimensions": 13,
+                "1-NN": 0.0136,
+                "T": 0.9989,
+                "C": 0.9989,
+                "time": 2.512627,
+                "status": null,
+                "restricted": 611,
+                "artificial_connected": null
+            }
         }
     },
     "olivetti": {
@@ -12748,6 +13240,129 @@
                 "time": 30.717743,
                 "status": "Solved",
                 "restricted": 26,
+                "artificial_connected": null
+            }
+        },
+        "pca": {
+            "5": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9872,
+                "C": 0.993,
+                "time": 0.12986,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9856,
+                "C": 0.9923,
+                "time": 0.136874,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9841,
+                "C": 0.9914,
+                "time": 0.137258,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9829,
+                "C": 0.9908,
+                "time": 0.105324,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.982,
+                "C": 0.9902,
+                "time": 0.153684,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9814,
+                "C": 0.9897,
+                "time": 0.128342,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9803,
+                "C": 0.9893,
+                "time": 0.146502,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9798,
+                "C": 0.9887,
+                "time": 0.137616,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9793,
+                "C": 0.9882,
+                "time": 0.13539,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9788,
+                "C": 0.9879,
+                "time": 0.166523,
+                "status": null,
+                "restricted": 306,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 400,
+                "#dimensions": 8,
+                "1-NN": 0.1275,
+                "T": 0.9784,
+                "C": 0.9877,
+                "time": 0.123288,
+                "status": null,
+                "restricted": 306,
                 "artificial_connected": null
             }
         }
@@ -18488,6 +19103,129 @@
                 "time": 16.715977,
                 "status": null,
                 "restricted": null,
+                "artificial_connected": null
+            }
+        },
+        "pca": {
+            "5": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9286,
+                "C": 0.9952,
+                "time": 1.372144,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "6": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9297,
+                "C": 0.9949,
+                "time": 1.405255,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "7": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9302,
+                "C": 0.9946,
+                "time": 1.388893,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "8": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9306,
+                "C": 0.9943,
+                "time": 1.434065,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "9": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.931,
+                "C": 0.994,
+                "time": 1.360522,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "10": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9311,
+                "C": 0.9938,
+                "time": 1.441414,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "11": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9313,
+                "C": 0.9936,
+                "time": 1.549589,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "12": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9318,
+                "C": 0.9934,
+                "time": 1.419971,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "13": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9324,
+                "C": 0.9932,
+                "time": 1.41281,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "14": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9325,
+                "C": 0.993,
+                "time": 1.471549,
+                "status": null,
+                "restricted": 3,
+                "artificial_connected": null
+            },
+            "15": {
+                "#points": 2000,
+                "#dimensions": 2,
+                "1-NN": 0.1965,
+                "T": 0.9327,
+                "C": 0.9929,
+                "time": 1.569661,
+                "status": null,
+                "restricted": 3,
                 "artificial_connected": null
             }
         }

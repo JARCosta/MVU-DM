@@ -15,7 +15,7 @@
 \contentsline {subsubsection}{\numberline {2.2.1.A}Principal Component Analysis}{7}{subsubsection.2.2.1.1}%
 \contentsline {subsubsection}{\numberline {2.2.1.B}Multidimensional Scaling}{9}{subsubsection.2.2.1.2}%
 \contentsline {paragraph}{\numberline {A~--}Observations}{10}{paragraph.2.2.1.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}Non-Linear Methods}{10}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.2}NonLinear Methods}{10}{subsection.2.2.2}%
 \contentsline {subsubsection}{\numberline {2.2.2.A}Isometric Mapping (Isomap)}{10}{subsubsection.2.2.2.1}%
 \contentsline {subsubsection}{\numberline {2.2.2.B}Locally Linear Embedding (LLE)}{11}{subsubsection.2.2.2.2}%
 \contentsline {subsubsection}{\numberline {2.2.2.C}Laplacian Eigenmaps (LE)}{12}{subsubsection.2.2.2.3}%
@@ -25,15 +25,16 @@
 \contentsline {subsubsection}{\numberline {2.2.2.G}Kernel PCA (K-PCA)}{15}{subsubsection.2.2.2.7}%
 \contentsline {subsubsection}{\numberline {2.2.2.H}Maximum Variance Unfolding (MVU)}{16}{subsubsection.2.2.2.8}%
 \contentsline {section}{\numberline {2.3}Related Work}{17}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Out-of-sample Extension}{17}{subsection.2.3.1}%
-\contentsline {subsubsection}{\numberline {2.3.1.A}Nystrom Method}{17}{subsubsection.2.3.1.1}%
-\contentsline {subsubsection}{\numberline {2.3.1.B}Landmark Extension}{18}{subsubsection.2.3.1.2}%
-\contentsline {subsection}{\numberline {2.3.2}Enhanced Neighbourhood Graph}{20}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Colored Maximum Variance Unfolding (C-MVU)}{21}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.1}Non-spectral Methods}{17}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Out-of-sample Extension}{17}{subsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.2.A}Nystrom Method}{18}{subsubsection.2.3.2.1}%
+\contentsline {subsubsection}{\numberline {2.3.2.B}Landmark Extension}{18}{subsubsection.2.3.2.2}%
+\contentsline {subsection}{\numberline {2.3.3}Enhanced Neighbourhood Graph}{20}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Colored Maximum Variance Unfolding (C-MVU)}{22}{subsection.2.3.4}%
 \contentsline {chapter}{\numberline {3}Maximum Variance Unfolding on Disjoint Manifolds}{23}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Algorithm Description}{24}{section.3.1}%
 \contentsline {subsection}{\numberline {3.1.1}Local Stage}{25}{subsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.1.2}Global Stage}{26}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.2}Global Stage}{27}{subsection.3.1.2}%
 \contentsline {chapter}{\numberline {4}Results}{29}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Datasets}{30}{section.4.1}%
 \contentsline {section}{\numberline {4.2}Metrics}{31}{section.4.2}%

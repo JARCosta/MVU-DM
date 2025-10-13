@@ -39,16 +39,17 @@ def build_table(data: dict, metric: str) -> str:
         ("olivetti", "Olivetti"),
     ]
     methods = [
+        # ("pca", "PCA"),
         ("isomap", "Isomap"),
         ("isomap.eng", "Isomap+ENG"),
         ("lle", "LLE"),
         ("hlle", "HLLE"),
         ("le", "LE"),
         ("ltsa", "LTSA"),
-        ("tsne", "T-SNE"),
+        # ("tsne", "T-SNE"),
         ("kpca", "K-PCA"),
         ("mvu", "MVU"),
-        ("mvu.eng", "MVU+ENG"),
+        # ("mvu.eng", "MVU+ENG"),
         ("mvu.based", "MVU-DM"),
     ]
 

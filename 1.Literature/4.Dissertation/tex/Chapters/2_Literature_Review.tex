@@ -4,10 +4,10 @@
 \section{Convex Optimization}
 
     \subsection{Convex Sets}
-        Given a set $S$, it is considered convex if and only if for any pair of points, all points in the straight line between them are contained in the set.
+        Given a set $\mathcal{S}$, it is considered convex if and only if for any pair of points $x,y \in \mathcal{S}$, all points in the straight line between them are contained in the set.
         This is a simplification of the following condition:
         \begin{equation}
-            ( 1 - \alpha)x + \alpha y \in S, \quad \forall \alpha \in [0, 1], \forall {x,y} \in S.
+            ( 1 - \alpha)x + \alpha y \in \mathcal{S}, \quad \forall \alpha \in [0, 1], \forall {x,y} \in \mathcal{S}.
         \end{equation}
 
 
@@ -46,7 +46,7 @@
 
 \section{Dimensionality Reduction}
 
-    Every dataset is set to have an intrinsic dimensionality, which is the minimum number of parameters needed to represent the data without losing information. This intrinsic dimensionality can be lower than the actual number of features or dimensions in the dataset, especially if the data lies on a lower-dimensional manifold within the higher-dimensional space.
+    Every dataset has an intrinsic dimensionality, which is the minimum number of parameters needed to represent the data without losing information. This intrinsic dimensionality can be lower than the actual number of features or dimensions in the dataset, especially if the data lies on a lower-dimensional manifold within the higher-dimensional space.
 
     The goal of dimensionality reduction is to simplify a dataset while preserving its essential structure and relationships. This is particularly important in high-dimensional spaces, where the curse of dimensionality can make analysis and visualization challenging.
 
@@ -70,7 +70,7 @@
             \end{align}
             where $\boldsymbol{X'}_k\in\mathbb{R}^n$ represents the $\boldsymbol{X}_k$ matrix centered by components. \\
             
-            Now that we have a similarity matrix $\boldsymbol{\Sigma}$, we look for a new orthogonal basis that maximizes the variance of the dataset over the minimum components possible. A matrix of such nature is guaranteed to be symmetric and positive semi-definite matrix. Meaning that performing an \ac{EVD} over this matrix, it returns a set of orthogonal eigenvalues and subsequent eigenvectors, representing the orthogonal basis that maximizes the dataset's variance. These pairs of eigenvectors and eigenvalues, when analyzed individually, represent each of the new directions of the new eigenbasis and the scale of the variance of the dataset over that particular direction.
+            Now that we have a similarity matrix $\boldsymbol{\Sigma}$, we look for a new orthogonal basis that maximizes the variance of the dataset over the minimum components possible. A matrix of such nature is guaranteed to be symmetric and positive semi-definite. This means that performing an \ac{EVD} over this matrix, it returns a set of orthogonal eigenvalues and subsequent eigenvectors, representing the orthogonal basis that maximizes the dataset's variance. These pairs of eigenvectors and eigenvalues, when analyzed individually, represent each of the new directions of the new eigenbasis and the scale of the variance of the dataset over that particular direction.
 
             This approach can be applied using a Gram matrix $\boldsymbol{K}=\boldsymbol{XX}^\top$ instead of the covariance matrix. If the input data $\boldsymbol{X}$ is not mean-centered beforehand, the Gram matrix $\boldsymbol{K}$ must be double-centered to ensure the projection maximizes variance.
 
@@ -96,7 +96,7 @@
             \end{equation}
             where $\boldsymbol{\lambda}$ is the resulting diagonal matrix of eigenvalues, and $\boldsymbol{V}$ is the matrix of columnwise corresponding eigenvectors.
 
-            The eigenvalues are then sorted in descending order, and the $d$ biggest ones are selected, along with their corresponding eigenvectors. This way, we ensure that the selected eigenvectors represent the directions of the new basis that retain the most variance of the original dataset. Meaning that $\boldsymbol{\lambda}$ is reduced from $\mathbb{R}^{D\times D}$ to $\mathbb{R}^{d\times d}$, and $\boldsymbol{V}$ is reduced from $\mathbb{R}^{D\times D}$ to $\mathbb{R}^{D\times d}$.
+            The eigenvalues are then sorted in descending order, and the $d$ biggest ones are selected, along with their corresponding eigenvectors. This way, we ensure that the selected eigenvectors represent the directions of the new basis that retain the most variance of the original dataset. This means that $\boldsymbol{\lambda}$ is reduced from $\mathbb{R}^{D\times D}$ to $\mathbb{R}^{d\times d}$, and $\boldsymbol{V}$ is reduced from $\mathbb{R}^{D\times D}$ to $\mathbb{R}^{D\times d}$.
 
             Finally, to project the data points from the higher-dimensional space to the lower one, perform:
             \begin{equation}
@@ -150,15 +150,15 @@
 
             
             \paragraph{Observations}
-            Although linear methods can be very useful and accurate on many linear cases, because they assume linearity between variables, when put to use on data sampled from non-linear manifolds they can't capture this complex relation between variables, so their tendency to underperform in function of the curvature of the nonlinear manifold.
+            Although linear methods can be very useful and accurate on many linear cases, because they assume linearity between variables, when put to use on data sampled from nonlinear manifolds they can't capture this complex relation between variables, so their tend to underperform in function of the curvature of the nonlinear manifold.
 
-    \subsection{Non-Linear Methods}
-        Non-linear methods are designed to capture the complex relations between variables that linear methods fail to represent. They are usually based on the assumption of local linearity, where the manifold can be approximated as linear in small regions around each point. This means that the Euclidean distance between two very close points can be used as an approximation of the true distance along the manifold, ignoring its curvature in that small region.
+    \subsection{NonLinear Methods}
+        Nonlinear methods are designed to capture the nonlinear relations between variables that linear methods fail to represent. They are usually based on the assumption of local linearity, where the manifold can be approximated as linear in small regions around each point. This means that the Euclidean distance between two very close points can be used as an approximation of the true distance along the manifold, ignoring its curvature in that small region.
 
         \subsubsection{Isometric Mapping (Isomap)} 
             The \ac{Isomap} \cite{isomap} reduction method can be seen as an extension of MDS, where the distance matrix to be used is not calculated by Euclidean distances but rather by geodesic distances.
 
-            \textit{Local linearity} is an important and common assumption made by many non-linear methods, where the curvature of the manifold in the small region around a point can be considered linear. This means that the true distance between two very close points can be approximated by the Euclidean distance, ignoring the curvature of the manifold in that small region. This is the basis for many non-linear methods, including \ac{Isomap}.
+            \textit{Local linearity} is an important and common assumption made by many nonlinear methods, where the curvature of the manifold in the small region around a point can be considered linear. This means that the true distance between two very close points can be approximated by the Euclidean distance, ignoring the curvature of the manifold in that small region. This is the basis for many nonlinear methods, including \ac{Isomap}.
 
             The geodesic distance is the theoretical distance between two points along a manifold. In practice, by assuming local linearity, the geodesic distance is approximated by the cumulative distance between points along the manifold. It is then possible to, following shortest paths finding algorithms like Dijkstra or Floyd-Warshall, build a geodesic distance matrix.
             
@@ -353,8 +353,17 @@
 
 \section{Related Work}
 
+    \subsection{Non-spectral Methods}
+        Alongside the previously mentioned \ac{t-SNE}, other non-spectral methods exist, such as \ac{SOM} \cite{som} and \ac{UMAP} \cite{umap}.
+
+        \ac{SOM} involves building a grid of neurons, where each neuron has a set of weights respective to each datapoint. During training, the weights are adjusted to minimize the distance between the input data and the weights of the neurons, essencially laying the grid of neurons over the data structure. This method is particularly useful for visualizing high-dimensional data in a two-dimensional space, as it preserves the topological properties of the input data.
+
+        \ac{UMAP} \cite{umap} is a more recent method that constructs a high-dimensional graph representation of the data, capturing both local and global structures. It then optimizes a low-dimensional representation of this graph using stochastic gradient descent. \ac{UMAP} is known for its speed and ability to handle large datasets, making it a popular choice for dimensionality reduction and visualization tasks.
+
+        All these non-spectral methods present the advantage of not requiring the computation of eigenvalues and eigenvectors. However, they distort the data structure more significantly and may not provide adequate results for additional work after the embedding process.
+
     \subsection{Out-of-sample Extension}
-        The out-of-sample extension is a technique used to extend the learned low-dimensional representation of a dataset to new, unseen data points. This is particularly important in manifold learning and dimensionality reduction methods, where the goal is to find a lower-dimensional embedding of high-dimensional data while preserving its intrinsic structure.
+        Out-of-sample extensions are used to extend the learned low-dimensional representation of a dataset to new, unseen data points. This is particularly important in manifold learning and dimensionality reduction methods, where the goal is to find a lower-dimensional embedding of high-dimensional data while preserving its intrinsic structure.
 
         This application is most frequently applied due to the incremental additions of new data points to the original dataset. However, it is also crucial for datasets that are too large to be processed in a single batch, as it allows for the efficient embedding of new points without having to recompute the entire embedding from scratch.
 
@@ -364,7 +373,7 @@
         \subsubsection{Nystrom Method}
             The Nystrom method \cite{nystrom} is a technique used to approximate the eigenfunctions and eigenvalues of large kernel matrices, which are commonly encountered in kernel-based machine learning algorithms. The method is particularly useful for scaling up algorithms that involve large datasets, as it allows for efficient computation of the kernel matrix by using a subset of the data.
 
-            The Nystrom method works by selecting a small subset of $m$ representative points, also referenced as landmark points, from the original dataset of size $n$. The kernel matrix is then computed only for these points, resulting in a smaller $m \times m$ matrix. The remaining entries of the full $n \times n$ kernel matrix are approximated using a Nystrom approximation.
+            The Nystrom method works by selecting a small subset of $m$ representative points, also called as landmark points, from the original dataset of size $n$. The kernel matrix is then computed only for these points, resulting in a smaller $m \times m$ matrix. The remaining entries of the full $n \times n$ kernel matrix are approximated using a Nystrom approximation.
 
             Having computed the kernel matrix $\boldsymbol{K}_m$ for the $m$ representative points, the extension then compute the kernel values between the remaining $n-m$ points and the $m$ representative points, resulting in a matrix $\boldsymbol{K}_{nm}$ of size $(n-m) \times m$.
 
@@ -389,7 +398,7 @@
 
         \subsubsection{Landmark Extension}
             The landmark extension is a general approach to scale up manifold learning algorithms to handle larger datasets. This
-            general approach \cite{landmark-general} has been successfully applied on MVU \cite{landmark-mvu}, isomap \cite{landmark-isomap} and LLE \cite{landmark-lle}.
+            general approach \cite{landmark-general} has been successfully applied on \ac{MVU} \cite{landmark-mvu}, \ac{Isomap} \cite{landmark-isomap} and \ac{LLE} \cite{landmark-lle}.
 
             The main idea is to select a small subset of landmark points from the dataset and perform the dimensionality reduction only on these points. The remaining points are then embedded based on their relationships with the landmark points. Performance-wise, this approach significantly reduces the computational complexity of the algorithms, making them more scalable to larger datasets.
 
@@ -457,7 +466,7 @@
 
     Assuming the dataset given to this method forms a disconnected neighbourhood graph, the algorithm starts by identifying the connected components of the initial k-NN graph. During each iteration, the algorithm considers each disconnected component and evaluates potential connections to its closest neighboring component. The computation to find the best connections between two components is as follows:
     \begin{itemize}
-        \item Compute the intrinsic dimensionality $d$ of the data using a Maximum Likelihood Estimator \cite{mle};
+        \item Compute an approximation of the intrinsic dimensionality $d$ of the data using a Maximum Likelihood Estimator \cite{mle};
         \item Compute the average contribution ratio $\eta^{(d)}$ of the top $d$ principal directions along the component;
         \item Find the $l$ shortest connections between the two components ($l$ starts at $d+1$);
         \item Compute the connections contribution ratio $\eta^{(d, l)}$ of the top $d$ singular values;
