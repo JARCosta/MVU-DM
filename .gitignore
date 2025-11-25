@@ -10,13 +10,12 @@ desktop.ini
 2.Development/1.Code/datasets/imagenet_lt_test
 2.Development/1.Code/datasets/inat_lt_train
 
-images
 
 .venv
 .testvenv
 
+images
 cache
-*/out/
-
-*/99.Secrets
+out/
+99.*/
 
