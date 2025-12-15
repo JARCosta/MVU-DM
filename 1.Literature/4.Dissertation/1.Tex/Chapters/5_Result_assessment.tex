@@ -240,9 +240,7 @@ All methods are implemented using the Python \cite{python} library \texttt{sciki
 
 
 
-        The results of the experiments are summarized in \Cref{tab:1NN,tab:trustworthiness,tab:continuity}. Each table is independent and presents the best result from each method, on each dataset, for the respective metric. The user parameter $k$ can take different values between the tables, as some tasks may consider single measures.
-        
-        The best result on each dataset is highlighted in bold.
+        The results of the experiments are summarized in \Cref{tab:1NN,tab:trustworthiness,tab:continuity}. Each table is independent and presents the best result from each method, on each dataset, for the respective metric. The user parameter $k$ can take different values between the tables, as some tasks may consider single measures. The best result on each dataset is highlighted in bold.
 
         There is a visible and unexpected lead in performance of the \ac{KPCA} algorithm in the natural datasets. However, \ac{PCA}, as a linear method, on a fast analysis also performed well on these datasets. It is possible that they don't evaluate the full potential of the nonlinear methods. This happening however, does not undermine the performance of the other methods, and the necessity to explore their capabilities further.
 
@@ -256,7 +254,7 @@ All methods are implemented using the Python \cite{python} library \texttt{sciki
         
 
         \begin{table}[t]
-        \caption{Time speedup of MVU-DM compared to MVU for different values of $k$}
+        \caption{Computation time ratio between the MVU-DM and MVU, for different values of $k$ (Larger values are better)}
         \label{tab:speedup}
         \begin{center}
         \begin{tabular}{|l|c|c|c|c||c|c|c|c|}
@@ -273,9 +271,9 @@ All methods are implemented using the Python \cite{python} library \texttt{sciki
 
 
 
-        The main improvement from the vanilla \ac{MVU} is best represented, however, in the time performance. As shown in \Cref{tab:speedup}, the \ac{MVU-DM} achieves significant speedups compared to the \ac{MVU}, especially for smaller values of $k$, creating more disconnected components. This speedup is more pronounced on Synthetic datasets, where the sizes of disconnected components are more balanced. In natural datasets, there was a clear presence of a dominant large component, making the individual optimization tasks less balanced, and thus the speedup less pronounced.
+        The main improvement from the vanilla \ac{MVU} is best represented, however, in the computation time. This metric is computed by deviding the MVU's computation time by the MVU-DM's computation time, meaning the MVU-DM is that times faster then MVU. As shown in \Cref{tab:speedup}, the \ac{MVU-DM} achieves significant speedups compared to the \ac{MVU}, especially for smaller values of $k$, creating more disconnected components. This speedup is more pronounced on Synthetic datasets, where the sizes of disconnected components are more balanced. In natural datasets, there was a clear presence of a dominant component, making the individual optimization tasks less balanced, and thus the speedup less pronounced.
 
-        On the \ac{MVU-DM} python implementation, there is a section for launching a given number of matlab engines. On natural datasets, it was found that the data frequently forms a principal manifold; it was visible that while one engine was solving the largest component, a single additional engine was able to process all the other tasks. Thus, on natural datasets, the number of engines was limited to two. On synthetic datasets, however, with a more balanced distribution of points per component, the use of more engines is helpful; one engine per component was the ideal case.
+        On the applied \ac{MVU-DM} python implementation, there is a section for launching a given number of matlab engines. On natural datasets, it was found that the data frequently forms a principal manifold; it was visible that while one engine was solving the largest component, a single additional engine was able to process all the other tasks. Thus, on natural datasets, the number of engines was limited to two. On synthetic datasets, however, with a more balanced distribution of points per component, the use of more engines is helpful; one engine per component was the ideal case.
 
         Further studies could evaluate the impact of purposely creating more disconnected components, even if the data is not naturally structured that way. This could potentially lead to further speedups, although it may also impact the quality of the embeddings. Studies like \cite{adaptive} have already explored the idea of adaptively selecting the neighborhood size to create more balanced components, which could show promising results on this front.
 

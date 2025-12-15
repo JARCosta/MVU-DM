@@ -28,7 +28,10 @@ def broken(n_points, noise, class_splits=2):
     t3 = (0.8 * np.pi) * (np.random.rand(n_points//4, 1)) - 3/2 * np.pi + 1.6 * np.pi
     t4 = (0.4 * np.pi) * (np.random.rand(n_points//4, 1)) - 3/2 * np.pi + 2.6 * np.pi
     t = np.vstack([t0, t1, t2, t3, t4])
-    # t = np.vstack([t2, t3])
+    # t0 = (0.4 * np.pi) * (np.random.rand(n_points% 2, 1)) - 3/2 * np.pi + 0.6 * np.pi
+    # t2 = (0.8 * np.pi) * (np.random.rand(n_points//2, 1)) - 3/2 * np.pi + 0.6 * np.pi
+    # t3 = (0.8 * np.pi) * (np.random.rand(n_points//2, 1)) - 3/2 * np.pi + 1.6 * np.pi
+    # t = np.vstack([t0, t2, t3])
     
     height = 2 * np.random.rand(n_points, 1)
     X = np.hstack([

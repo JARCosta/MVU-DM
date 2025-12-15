@@ -21,6 +21,8 @@ def _plot_data(ax:Axes, data:np.ndarray, NM:np.ndarray=np.zeros((1,1)), c="blue"
 
     if type(c) != str:
         cmap = "rainbow"
+        # cmap = "viridis"
+        # cmap = "turbo"
         assert len(c) == len(data), f"len(c) != len(data): {len(c)} != {len(data)}"
     else:
         cmap = None
@@ -33,7 +35,7 @@ def _plot_data(ax:Axes, data:np.ndarray, NM:np.ndarray=np.zeros((1,1)), c="blue"
         x_line = [a[0], b[0]]
         y_line = [a[1], b[1]]
         z_line = [a[2], b[2]]
-        ax.plot(x_line, y_line, z_line, color="blue", alpha=0.2)
+        ax.plot(x_line, y_line, z_line, color="blue", alpha=0.8)
     # ax.set_xlabel(f"D1")
     # ax.set_ylabel(f"D2")
     # ax.set_zlabel(f"D3")

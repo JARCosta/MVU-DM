@@ -60,6 +60,7 @@ def main(paper:str, model_list:list, dataset_list:list, n_points:int, k_small:in
                     "paper": paper,
                     "model": model,
                     "dataname": dataname,
+                    "seed": seed,
                     
                     "intrinsic": datasets[dataname]['intrinsic'] if 'intrinsic' in datasets[dataname] else None,
                     "#points": X.shape[0],

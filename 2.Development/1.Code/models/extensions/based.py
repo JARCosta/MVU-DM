@@ -124,9 +124,10 @@ def _engine_worker(work_queue, Yl_results, results_lock, model_args, k1, k2, eng
             utils.important(f"Engine {engine_id} - Component {i} took {end_time - start_time} seconds")
             # with open(f"process.csv", "a") as f:
             #     f.write(f"{i},{(end_time - start_time).total_seconds()},{start_time.strftime('%M:%S')},{end_time.strftime('%M:%S')} \n")
-            work_queue.task_done()
-        except:
-            # Timeout or other error, continue checking for work
+        except Exception as e:
+            print(f"Engine {engine_id} encountered an error: {e}")
+            import traceback
+            print(f"{traceback.format_exc()}")
             continue
 
 
@@ -156,7 +157,20 @@ class Based:
             utils.warning("The data is already connected. Running default model.")
             self.model_args['artificial_connected'] = False
             return None, None
-        
+
+        if self.model_args['photos']:
+            # NM = utils.neigh_graph(X, k1, bidirectional=True)
+            fig, ax = plot.plot(X, NG.toarray(), c=labels, c_scale=[-1, cc], block=False)
+            ax.set_xticks([round(min(X[:, 0]), 0), round(max(X[:, 0]), 0)])
+            ax.set_yticks([round(min(X[:, 1]), 0), round(max(X[:, 1]), 0)])
+            ax.set_zticks([round(min(X[:, 2]), 0), round(max(X[:, 2]), 0)])
+            ax.view_init(elev=15, azim=-60)
+            ax.set_proj_type('ortho')
+            ax.grid(False)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D0.connected_components.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D0.connected_components.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
+
         Xl:list[np.ndarray] = [X[labels == c] for c in range(cc)]
         Ll:list[np.ndarray] = [Ls[labels == c] for c in range(cc)]
         return Xl, Ll
@@ -787,7 +801,8 @@ class Based:
                 import os
                 if not os.path.exists(f'images/{self.model_args["dataname"]}/'):
                     os.makedirs(f'images/{self.model_args["dataname"]}/')
-                plt.savefig(f'images/{self.model_args["dataname"]}/1a.original.{i}.pdf', format='pdf', transparent=True, bbox_inches='tight')
+                plt.savefig(f'images/{self.model_args["dataname"]}/1a.original.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/1a.original.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
         if self.model_args['photos']:
             color = [i for i in range(len(Xl)) for _ in range(len(Xl[i]))]
@@ -797,7 +812,8 @@ class Based:
             ax.set_yticks([round(min(Xs[:, 1]), 0), round(max(Xs[:, 1]), 0)])
             ax.set_zticks([round(min(Xs[:, 2]), 0), round(max(Xs[:, 2]), 0)])
             ax.grid(False)
-            plt.savefig(f'images/{self.model_args["dataname"]}/2a.original.pdf', format='pdf', transparent=True, bbox_inches='tight')
+            plt.savefig(f'images/{self.model_args["dataname"]}/2a.original.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/2a.original.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
 
         # if self.model_args['preview']:
@@ -826,7 +842,8 @@ class Based:
                 ax.set_zticks([])
                 ax.grid(False)
                 ax.view_init(elev=90, azim=-90)
-                plt.savefig(f'images/{self.model_args["dataname"]}/1b.linearised.{i}.pdf', format='pdf', transparent=True, bbox_inches='tight')
+                plt.savefig(f'images/{self.model_args["dataname"]}/1b.linearised.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/1b.linearised.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
 
         utils.important(f"Building global MVU")
@@ -848,8 +865,8 @@ class Based:
                 ax.view_init(elev=90, azim=-90)
                 ax.set_proj_type('ortho')
                 ax.grid(False)
-                plt.savefig(f'images/{self.model_args["dataname"]}/2b.linearised.representative.{i}.pdf', format='pdf', transparent=True, bbox_inches='tight')
-        
+                plt.savefig(f'images/{self.model_args["dataname"]}/2b.linearised.representative.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/2b.linearised.representative.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
                 # Highlight convex hull of representative points
                 try:
@@ -880,12 +897,114 @@ class Based:
                 ax.set_zticks([])
                 ax.grid(False)
                 ax.view_init(elev=90, azim=-90)
-                plt.savefig(f'images/{self.model_args["dataname"]}/1c.linearised.representative.{i}.pdf', format='pdf', transparent=True, bbox_inches='tight')
-        
+                plt.savefig(f'images/{self.model_args["dataname"]}/1c.linearised.representative.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/1c.linearised.representative.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
         L = self.chose_intercomponent_connections_default(Xl, M) # after PCA, before iterative
         # M = self.chose_representative_points_iterative(Yl, d, M) # after default, before k2
         # L = self.chose_intercomponent_connections_k2(Xl, M, k2) # after any M
+
+        if self.model_args['photos']:
+            for i, Yi in enumerate(Yl):
+
+                representative_mask = np.ones(len(Yi)) * i
+                representative_mask[M[i]] = -1
+                fig, ax = plot.plot(Yi, c=representative_mask, c_scale=[-1, len(Yl)], block=False)
+                ax.set_xticks([round(min(Yi[:, 0]), 0), round(max(Yi[:, 0]), 0)])
+                ax.set_yticks([round(min(Yi[:, 1]), 0), round(max(Yi[:, 1]), 0)])
+                ax.set_zticks([])
+                ax.view_init(elev=90, azim=-90)
+                ax.set_proj_type('ortho')
+                ax.grid(False)
+                plt.savefig(f'images/{self.model_args["dataname"]}/2b.linearised.representative.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/2b.linearised.representative.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
+                # Highlight convex hull of representative points
+                try:
+                    from scipy.spatial import ConvexHull
+                    rep_points = Yi[M[i]]
+                    # Ensure 3D for plotting on 3D axes
+                    if rep_points.shape[1] < 3:
+                        rep_points = np.hstack((rep_points, np.zeros((rep_points.shape[0], 3 - rep_points.shape[1]))))
+                    # Compute hull in the intrinsic dimensions (with jitter if degenerate handled by QJ)
+                    hull = ConvexHull(rep_points, qhull_options="Qa QJ")
+                    # Draw hull edges
+                    for simplex in hull.simplices:
+                        verts = rep_points[simplex]
+                        if len(simplex) == 2:
+                            ax.plot(verts[:, 0], verts[:, 1], verts[:, 2], color='blue', alpha=0.8)
+                        elif len(simplex) == 3:
+                            # three edges of the triangle
+                            ax.plot([verts[0,0], verts[1,0]], [verts[0,1], verts[1,1]], [verts[0,2], verts[1,2]], color='red', alpha=0.8)
+                            ax.plot([verts[1,0], verts[2,0]], [verts[1,1], verts[2,1]], [verts[1,2], verts[2,2]], color='red', alpha=0.8)
+                            ax.plot([verts[2,0], verts[0,0]], [verts[2,1], verts[0,1]], [verts[2,2], verts[0,2]], color='red', alpha=0.8)
+                    # Emphasize representative points
+                    ax.scatter(rep_points[:, 0], rep_points[:, 1], rep_points[:, 2], color='red', s=30, alpha=1.0)
+                except Exception as _e:
+                    pass
+                # ax.view_init(elev=75, azim=75)
+                ax.set_xticks([round(min(Yi[:, 0]), 0), round(max(Yi[:, 0]), 0)])
+                ax.set_yticks([round(min(Yi[:, 1]), 0), round(max(Yi[:, 1]), 0)])
+                ax.set_zticks([])
+                ax.grid(False)
+                ax.view_init(elev=90, azim=-90)
+                plt.savefig(f'images/{self.model_args["dataname"]}/D3.local.M.{i}.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+                plt.savefig(f'images/{self.model_args["dataname"]}/D3.local.M.{i}.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
+
+        if self.model_args['photos']:
+            Xs = np.vstack(Xl)
+            
+            color = [i for i in range(len(Xl)) for _ in range(len(Xl[i]))]
+
+            for i in range(len(Xl)):
+                for p in M[i]:
+                    a_idx = np.sum([len(Xl[k]) for k in range(i)]) + p
+                    a_idx = int(a_idx)
+                    color[a_idx] = -1
+            
+            
+            NM = np.zeros((len(Xs), len(Xs)))
+
+
+            for [i, p], [j, q], _ in L:
+                a_idx = np.sum([len(Xl[k]) for k in range(i)]) + M[i][p]
+                b_idx = np.sum([len(Xl[k]) for k in range(j)]) + M[j][q]
+                a_idx, b_idx = int(a_idx), int(b_idx)
+                NM[a_idx, b_idx] = 1
+            
+            fig, ax = plot.plot(Xs, NM, c=color, c_scale=[-1, len(Xl)], block=False)
+            ax.set_xticks([round(min(Xs[:, 0]), 0), round(max(Xs[:, 0]), 0)])
+            ax.set_yticks([round(min(Xs[:, 1]), 0), round(max(Xs[:, 1]), 0)])
+            ax.set_zticks([round(min(Xs[:, 2]), 0), round(max(Xs[:, 2]), 0)])
+            ax.view_init(elev=15, azim=-60)
+            ax.set_proj_type('ortho')
+            ax.grid(False)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D1.inter-component.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D1.inter-component.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
+
+            for i in range(len(Xl)):
+                for p in M[i]:
+                    a_idx = np.sum([len(Xl[k]) for k in range(i)]) + p
+                    a_idx = int(a_idx)
+                    for q in M[i]:
+                        b_idx = np.sum([len(Xl[k]) for k in range(i)]) + q
+                        b_idx = int(b_idx)
+                        if a_idx != b_idx:
+                            NM[a_idx, b_idx] = 1
+
+            fig, ax = plot.plot(Xs, NM, c=color, c_scale=[-1, len(Xl)], block=False)
+            ax.set_xticks([round(min(Xs[:, 0]), 0), round(max(Xs[:, 0]), 0)])
+            ax.set_yticks([round(min(Xs[:, 1]), 0), round(max(Xs[:, 1]), 0)])
+            ax.set_zticks([round(min(Xs[:, 2]), 0), round(max(Xs[:, 2]), 0)])
+            ax.view_init(elev=15, azim=-60)
+            ax.set_proj_type('ortho')
+            ax.grid(False)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D2.global-stage.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/D2.global-stage.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
+
 
         Yl = self.equalize_dimensions(Yl) # equalize the dimensions across all the local MVUs
         YM = self.final_MVU(Xl, Yl, M, L, max(d))
@@ -931,11 +1050,12 @@ class Based:
             #         if N[i, j] != 0:
             #             plt.plot([YMs[i, 0], YMs[j, 0]], [YMs[i, 1], YMs[j, 1]], c='red', alpha=0.5)
             # plt.axis('equal')
-            # plt.savefig(f'images/2c.paralell.linearised.representative.F.pdf', format='pdf', transparent=True, bbox_inches='tight')
+            # plt.savefig(f'images/2c.paralell.linearised.representative.F.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            # plt.savefig(f'images/2c.paralell.linearised.representative.F.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
             # plt.show(block=False)
 
 
-
+            YMs = np.vstack(YM)
             fig, ax = plot.plot(YMs, get_NM(Xl, M, L, Yl), c=color, c_scale=[-1, len(YM)], block=False)
             ax.set_xticks([round(min(YMs[:, 0]), 0), round(max(YMs[:, 0]), 0)])
             ax.set_yticks([round(min(YMs[:, 1]), 0), round(max(YMs[:, 1]), 0)])
@@ -943,7 +1063,8 @@ class Based:
             ax.view_init(elev=90, azim=-90)
             ax.set_proj_type('ortho')
             ax.grid(False)
-            plt.savefig(f'images/{self.model_args["dataname"]}/2c.linearised.representative.pdf', format='pdf', transparent=True, bbox_inches='tight')
+            plt.savefig(f'images/{self.model_args["dataname"]}/2c.linearised.representative.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/2c.linearised.representative.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
 
             # component_selection = [0, 1, 3, 4, 5]
             # YM_selected = [YM[i] for i in component_selection]
@@ -1073,7 +1194,8 @@ class Based:
             # plt.clf()
             # plt.scatter(Ys[:, 0], Ys[:, 1], c=color, s=10, cmap="rainbow", vmin=0, vmax=len(Yl))
             # plt.axis('equal')
-            # plt.savefig(f'images/2d.paralell.linearised.representative.F.pdf', format='pdf', transparent=True, bbox_inches='tight')
+            # plt.savefig(f'images/{self.model_args["dataname"]}/2d.paralell.linearised.representative.F.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            # plt.savefig(f'images/{self.model_args["dataname"]}/2d.paralell.linearised.representative.F.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
             # plt.show(block=False)
 
             fig, ax = plot.plot(Ys, NM, c=color, c_scale=[-1, len(Yl)], block=False)
@@ -1083,9 +1205,9 @@ class Based:
             ax.grid(False)
             ax.view_init(elev=90, azim=-90)
             ax.set_proj_type('ortho')
-            plt.savefig(f'images/2d.paralell.linearised.representative.pdf', format='pdf', transparent=True, bbox_inches='tight')
-            
-            
+            plt.savefig(f'images/{self.model_args["dataname"]}/2d.paralell.linearised.representative.pdf', format='pdf', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+            plt.savefig(f'images/{self.model_args["dataname"]}/2d.paralell.linearised.representative.png', format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
+
             # component_selection = [1, 3, 4, 5]
             # X_selected = np.vstack([Xl[i] for i in component_selection])
             # Y_selected = np.vstack([Yl[i] for i in component_selection])

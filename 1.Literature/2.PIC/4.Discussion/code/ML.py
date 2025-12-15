@@ -15,6 +15,11 @@ def plot_3D(component_1, component_2, component_3, color, block=True):
     # plt.colorbar(scatter, label='Parameter t')
     # ax.set_title("3D S-Curve Data")
     ax.tick_params(color="white", labelcolor="white")
+    ax.set_xticks([])
+    ax.set_yticks([])
+    ax.set_zticks([])
+    ax.view_init(elev=10, azim=-80)
+    plt.savefig("Isomap_3D.png", format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
     plt.show(block=block)
 
 # Plot the original 3D data
@@ -34,6 +39,7 @@ def plot_2D(component_1, component_2, color):
     # plt.ylabel("Component 2")
     plt.xticks([])
     plt.yticks([])
+    plt.savefig("Isomap_2D.png", format='png', dpi=300, transparent=True, bbox_inches='tight', pad_inches=0)
     plt.show()
 
 # Plot the flattened 2D data

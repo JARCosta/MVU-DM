@@ -67,13 +67,17 @@ class MVU(models.Neighbourhood):
         n_matlab = matlab.double(X.shape[0])
 
         if self.model_args['cached']:
-            cache = utils.get_cached(self.model_args['model'], self.model_args['dataname'], self.n_neighbors, X, self.NM)
+            id = self.id if hasattr(self, 'id') else None
+            print(f"checking cache for {self.model_args['model']} {self.model_args['dataname']} k={self.n_neighbors}...")
+            cache = utils.get_cached(self.model_args['model'], self.model_args['dataname'], self.n_neighbors, X, self.NM, id)
             print(f"loaded from cache: {cache is not None}")
             if cache is not None:
                 self.kernel_ = cache['kernel']
                 self.X = cache['X']
                 self.NM = cache['NM']
                 return self
+        id = self.id if hasattr(self, 'id') else None
+        utils.clear_cache(self.model_args['model'], self.model_args['dataname'], self.n_neighbors, id)
         
         utils.stamp.print(f"*\t calling MATLAB")
         if self.matlab_eng is None:

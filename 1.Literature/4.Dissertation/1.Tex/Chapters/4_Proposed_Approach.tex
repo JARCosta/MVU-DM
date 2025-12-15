@@ -59,7 +59,7 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
     \subsection{Local Stage}
         The local stage of the \ac{MVU-DM} algorithm focuses on independently applying the \ac{MVU} algorithm to each disjoint component of the dataset. This stage is crucial for capturing the intrinsic structure of each manifold while ensuring that the local relationships between data points are preserved. This is the key improvement over the vanilla \ac{MVU} and the \ac{ENG}. These, instead of computing disjoint components individually, connect them, ending up with at least $n \times k$ connections, and a kernel matrix of size $n \times n$. \ac{MVU-DM} instead embeds each component individually, resulting in smaller kernel matrices of size $n_p \times n_p$, where $n_p$ is the number of points in component $p$. It is mathematically proven that the computational complexity of a regular \ac{MVU} grows cubically \cite{cube}, $O(n^3k^3)$. Thus, by dividing the dataset into $C$ components, the overall computational complexity is significantly reduced to $\sum_{p=1}^{C} O((n_p k)^3)$.
 
-        To distinguish between the different components, the extension builds the k-NN graph, with $k$ as a user-defined parameter. The graph is then analyzed to find its connected components, which represent the disjoint manifolds in the dataset, possibly through a Depth-First Search (DFS) or Breadth-First Search (BFS) algorithm. Each connected component is then treated as an independent dataset, and the \ac{MVU} algorithm is applied to each component separately.
+        To distinguish between the different components, the extension builds the k-NN graph, with $k$ as a user-defined parameter. The graph is then analyzed to find its connected components, which represent the disjoint manifolds in the dataset, possibly through a Depth-First Search (DFS) or Breadth-First Search (BFS) algorithm. This process separates the elements from \ref{fig:dataset_original} into components represented by \ref{fig:component_original}. Each connected component is then treated as an independent dataset, and the \ac{MVU} algorithm is applied to each component separately, as in \ref{fig:component_linearized}, \ref{fig:component_linearized_1} and \ref{fig:component_linearized_2}.
 
 
         \begin{figure}[htbp]
@@ -82,6 +82,8 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
         \end{inparaenum}
         The methods tested were (a) and (b), with (a) being chosen as the default method. The number of points mentioned is the minimum to guarantee the representation of all dimensions; those were the values used for the experiments. The final approach to chose representative points was excluded from the experiments, as it was found to select more datapoints than necessary, alongside with being susceptible to noise and outliers.
 
+        The results found by this process are represented in \Cref{fig:component_hull}.
+
         \begin{figure}[htbp]
             \centering
             \subfigure[Original dataset in $\mathbb{R}^3$]{
@@ -89,11 +91,11 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
                 \includegraphics[width=0.3\textwidth]{./Images/2a.paralell.original.pdf}
 }
             \subfigure[First component linearization]{
-                % \label{fig:component_linearized}
+                \label{fig:component_linearized_1}
                 \includegraphics[width=0.3\textwidth]{./Images/2b.paralell.linearised.representative.0.pdf}
             }
             \subfigure[Second component linearization]{
-                % \label{fig:component_hull}
+                \label{fig:component_linearized_2}
                 \includegraphics[width=0.3\textwidth]{./Images/2b.paralell.linearised.representative.1.pdf}
             }
             \caption{Linearization and representative points computation}
@@ -114,7 +116,7 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
 
         Once the inter-component connections are established, the subset of representative points and their computed connections are the main focus. This set does not only consist of the locally calculated representative points from each component, but also includes the points selected on the inter-component connections. From now on, the mentioned set of representative points will refer to this reference set, the inter-component connections refer to the connections between different components, and the intra-component connections refer to the connections within each component.
 
-        The \ac{MVU} algorithm is then applied to this new set of representative points, with an important modification: the intra-component distances remain constant. This means that during the optimization process, the relative positions between points within each component are fixed, allowing only inter-component adjustments. This constraint helps to maintain the local structures learned in the previous stage while enabling a coherent global arrangement.
+        The \ac{MVU} algorithm is then applied to this new set of representative points, with an important modification: the intra-component distances remain constant. This means that during the optimization process, the relative positions between points within each component are fixed, allowing only inter-component adjustments. This constraint helps to maintain the local structures learned in the previous stage while enabling a coherent global arrangement. This process starts from the linearized representative points of each component, as shown in \Cref{fig:global_hull}, and ends up with a global linearization of the entire dataset, as represented in \Cref{fig:global_linearized}.
 
         After obtaining the global embedding of the representative points, the final step involves aligning each component's embedding with its corresponding representative points in the global space. This is done by finding an affine transformation that maps the representative points to their new positions in the global embedding. It is calculated by solving the equations:
         \begin{equation}
@@ -142,20 +144,20 @@ The proposed extension, named \ac{MVU-DM}, will then handle the infeasibility pr
             \end{bmatrix}.
         \end{equation}
 
-        Finally, the embeddings of all components are combined to form the final low-dimensional representation of the entire dataset: $\boldsymbol{Y} = \bigcup_{p=1}^{C} \boldsymbol{Y}_p$.
+        Finally, the embeddings of all components are combined to form the final low-dimensional representation of the entire dataset: $\boldsymbol{Y} = \bigcup_{p=1}^{C} \boldsymbol{Y}_p$, represented in \Cref{fig:global_final}.
 
         \begin{figure}[htbp]
             \centering
             \subfigure[Global representation of a component]{
-                % \label{fig:component_original}
+                \label{fig:global_hull}
                 \includegraphics[width=0.3\textwidth]{./Images/1c.paralell.linearised.representative.0.pdf}
             }
             \subfigure[Global dataset linearized]{
-                % \label{fig:component_linearized}
+                \label{fig:global_linearized}
                 \includegraphics[width=0.3\textwidth]{./Images/2c.paralell.linearised.representative.pdf}
             }
             \subfigure[Final dataset]{
-                % \label{fig:component_hull}
+                \label{fig:global_final}
                 \includegraphics[width=0.3\textwidth]{./Images/2d.paralell.linearised.representative.pdf}
             }
             \caption{Linearization the global structure and final embedding}

@@ -32,7 +32,7 @@
 % -----------------------------------------------------------------------------
 %
 %\documentclass[defaultstyle,10pt,Helvetica,oneside]{istulthesis}
-\documentclass[defaultstyle,10pt,Helvetica,twoside,openright]{istulthesis}
+\documentclass[defaultstyle,10pt,Helvetica,twoside]{istulthesis}
 %
 % -----------------------------------------------------------------------------
 % The Preamble document contains all the necessary Packages for typesetting
@@ -74,7 +74,7 @@
 \end{keywords}
 \clearpage
 \thispagestyle{empty}
-\cleardoublepage
+% \cleardoublepage
 %
 % -----------------------------------------------------------------------------
 % O RESUMO
@@ -86,7 +86,7 @@
 \end{palavraschave}
 \clearpage
 \thispagestyle{empty}
-\cleardoublepage
+% \cleardoublepage
 %
 % -----------------------------------------------------------------------------
 % This is required for the Fancy Chapters with minitoc
@@ -100,30 +100,30 @@
 \tableofcontents
 % If Printing on DOUBLE SIDED pages, the second page should be white.
 % Otherwise, comment the following command:
-\cleardoublepage
+% \cleardoublepage
 % reposition baseline
 \renewcommand{\baselinestretch}{1.5}
 % % -----------------------------------------------------------------------------
 % % List of Figures
 % \pdfbookmark[1]{List of Figures}{lof}
 % \listoffigures
-% \cleardoublepage
+% % \cleardoublepage
 % % -----------------------------------------------------------------------------
 % \begingroup 
 % \pdfbookmark[1]{List of Tables}{lot}
 % \listoftables
-% \cleardoublepage
+% % \cleardoublepage
 % % -----------------------------------------------------------------------------
 % % List of Algorithms
 % \pdfbookmark[1]{List of Algorithms}{loa}
 % \listofalgorithms
 % \endgroup
-% \cleardoublepage
+% % \cleardoublepage
 % % -----------------------------------------------------------------------------
 % % Listings
 % \pdfbookmark[1]{Listings}{lol}
 % \lstlistoflistings
-% \cleardoublepage
+% % \cleardoublepage
 % -----------------------------------------------------------------------------
 % % List of acronyms
 \pdfbookmark[1]{Acronyms}{loac}
@@ -136,7 +136,7 @@
 % \pdfbookmark[1]{Glossary}{glo}
 % \printglossary[]
 
-\cleardoublepage
+% \cleardoublepage
 % -----------------------------------------------------------------------------
 \setcounter{page}{1} \pagenumbering{arabic}
 \baselineskip 18pt
@@ -146,48 +146,48 @@
 
 
 \input{./Chapters/1_Introduction.tex}
-\cleardoublepage
+% \cleardoublepage
 
 \input{./Chapters/2_Literature_Review.tex}
-\cleardoublepage
+% \cleardoublepage
 
 \input{./Chapters/3_Related_Work.tex}
-\cleardoublepage
+% \cleardoublepage
 
 \input{./Chapters/4_Proposed_Approach.tex}
-\cleardoublepage
+% \cleardoublepage
 
 \input{./Chapters/5_Result_assessment.tex}
-\cleardoublepage
+% \cleardoublepage
 
 \input{./Chapters/6_Conclusion.tex}
-\cleardoublepage
+% \cleardoublepage
 
 % Template chapters commented out to avoid undefined references
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_1.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 % 	
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_2.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_3.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_4.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_5.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 % \textcolor{brown}{
 % \input{./Chapters/template/Thesis-Chapter_6.tex}
-% \cleardoublepage
+% % \cleardoublepage
 % }
 
 % -----------------------------------------------------------------------------
@@ -237,7 +237,7 @@
 %% First Appendix
 \pdfbookmark[1]{Appendix A}{appendix}
 \input{./Chapters/Appendix.tex}
-\cleardoublepage
+% \cleardoublepage
 %% Second Appendix
 % \pdfbookmark[1]{Appendix B}{appendix}
 % \input{./Chapters/template/AppendixB.tex}

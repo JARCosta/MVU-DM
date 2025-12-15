@@ -238,11 +238,16 @@ def update_best_measures():
 
             model_measures = measures[dataname_it][model_it]
 
-            k_neighs = [int(n_neighs) for n_neighs in model_measures.keys()]
-            One_NN = [model_measures[n_neighs]['1-NN'] for n_neighs in model_measures.keys()]
-            T = [model_measures[n_neighs]['T'] for n_neighs in model_measures.keys()]
-            C = [model_measures[n_neighs]['C'] for n_neighs in model_measures.keys()]
-
+            k_neighs, One_NN, T, C = [], [], [], []
+            for n_neighs in model_measures.keys():
+                k_neighs.append(int(n_neighs))
+                # if any([data['1-NN'] is not None for seed, data in model_measures[n_neighs].items()]):
+                One_NN.append(np.mean([data['1-NN'] for seed, data in model_measures[n_neighs].items() if data['1-NN'] is not None]))
+                # else:
+                #     One_NN.append(None)
+                T.append(np.mean([data['T'] for seed, data in model_measures[n_neighs].items() if data['T'] is not None]))
+                C.append(np.mean([data['C'] for seed, data in model_measures[n_neighs].items() if data['C'] is not None]))
+            
             if len(k_neighs) == 0:
                 warning(f"No measures found for {dataname_it} {model_it}")
                 pop_model(dataname_it, model_it)
@@ -257,16 +262,17 @@ def update_best_measures():
             best_measures_k = [np.argmin(temp_One_NN), np.argmax(temp_T), np.argmax(temp_C)]
             best_measures[dataname_it][model_it] = {
                 '#neighs': '"' + str([k_neighs[best_measures_k[0]], k_neighs[best_measures_k[1]], k_neighs[best_measures_k[2]]]) + '"',
-                '#points': model_measures[str(k_neighs[best_measures_k[0]])]['#points'],
-                '1-NN': One_NN[best_measures_k[0]],
-                'T': T[best_measures_k[1]],
-                'C': C[best_measures_k[2]],
+                # '#points': model_measures[str(k_neighs[best_measures_k[0]])]['#points'],
+                '1-NN': round(One_NN[best_measures_k[0]], 4),
+                'T': round(T[best_measures_k[1]], 4),
+                'C': round(C[best_measures_k[2]], 4),
             }
     save_measures(best_measures, best=True)
 
 
 def add_measure(model_args:dict, dimensions:int, One_nn:float=None, T:float=None, C:float=None, time:float=None):
     dataname = model_args['dataname']
+    seed = model_args['seed']
     model = model_args['model']
     n_neighs = model_args['#neighs']
     points = model_args['#points']
@@ -287,8 +293,11 @@ def add_measure(model_args:dict, dimensions:int, One_nn:float=None, T:float=None
         data['artificial_connected'] = model_args['artificial_connected']
     
     measures = get_measures(dataname, model)
-    measures[dataname][model][str(n_neighs)] = data
-    measures[dataname][model] = dict(sorted([(int(k), v) for k, v in measures[dataname][model].items()]))
+    measures[dataname][model][str(n_neighs)] = measures[dataname][model].get(str(n_neighs), {})
+    measures[dataname][model][str(n_neighs)][str(seed)] = data
+    measures[dataname][model] = dict(sorted(measures[dataname][model].items(), key=lambda kv: int(kv[0])))
+    for k_neighs in list(measures[dataname][model].keys()):
+        measures[dataname][model][k_neighs] = dict(sorted(measures[dataname][model][k_neighs].items(), key=lambda kv: int(kv[0])))
     save_measures(measures, best=False)
     update_best_measures()
 
@@ -301,17 +310,18 @@ def json_to_csv(best:bool):
     
     with open(f"2.Development/2.Data/measures.{'best' if best else 'all'}.csv", "w") as f:
         if best:
-            f.write(f"dataname;model;n_neighs;points;1-NN;T;C\n")
+            f.write(f"dataname;model;n_neighs;1-NN;T;C\n")
             for dataname, model_data in measures.items():
                 for model, data in model_data.items():
                     if len(data) != 0:
-                        f.write(f"{dataname};{model};{data['#neighs']};{data['#points']};{data['1-NN']};{data['T']};{data['C']}\n")
+                        f.write(f"{dataname};{model};{data['#neighs']};{data['1-NN']};{data['T']};{data['C']}\n")
         else:
-            f.write(f"dataname;model;n_neighs;points;1-NN;T;C;dimensions;status;restricted;artificial_connected;time\n")
+            f.write(f"dataname;model;n_neighs;seed;points;1-NN;T;C;dimensions;status;restricted;artificial_connected;time\n")
             for dataname, model_data in measures.items():
                 for model, n_neighs_data in model_data.items():
-                    for n_neighs, data in n_neighs_data.items():
-                        f.write(f"{dataname};{model};{n_neighs};{data['#points']};{data['1-NN']};{data['T']};{data['C']};{data.get('#dimensions', None)};{data.get('status', None)};{data.get('restricted', None)};{data.get('artificial_connected', None)};{data.get('time', None)}\n")
+                    for n_neighs, seed_data in n_neighs_data.items():
+                        for seed, data in seed_data.items():
+                            f.write(f"{dataname};{model};{n_neighs};{seed};{data['#points']};{data['1-NN']};{data['T']};{data['C']};{data.get('#dimensions', None)};{data.get('status', None)};{data.get('restricted', None)};{data.get('artificial_connected', None)};{data.get('time', None)}\n")
 
 
 
@@ -327,9 +337,9 @@ def plot_measures(dataname:str, model:str, preview:bool=False, **kwargs):
 
     results = np.array([
         [int(k) for k in measures.keys()],
-        [measures[k]['1-NN'] for k in measures.keys()],
-        [measures[k]['T'] for k in measures.keys()],
-        [measures[k]['C'] for k in measures.keys()]
+        [np.mean([data['1-NN'] for seed, data in measures[k].items() if data['1-NN'] is not None]) for k in measures.keys()],
+        [np.mean([data['T'] for seed, data in measures[k].items() if data['T'] is not None]) for k in measures.keys()],
+        [np.mean([data['C'] for seed, data in measures[k].items() if data['C'] is not None]) for k in measures.keys()]
     ])
 
     fig, ax1 = plt.subplots()
@@ -432,3 +442,15 @@ def save_cached(model:str, dataname:str, n_neighbors:int, X:np.ndarray, NM:np.nd
     np.save(path + "X.npy", X)
     np.save(path + "NM.npy", NM)
     np.save(path + "kernel.npy", kernel)
+
+def clear_cache(model:str, dataname:str, n_neighbors:int, id:str=None):
+    import shutil
+    import os
+    path = f"cache/{model}/{dataname}/{n_neighbors}/"
+    if id is not None:
+        path += f"{id}/"
+    if os.path.exists(path):
+        try:
+            shutil.rmtree(path[:-1])  # remove trailing slash for rmtree
+        except PermissionError:
+            warning(f"Could not clear cache at {path}, permission denied.")

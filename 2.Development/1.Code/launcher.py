@@ -18,10 +18,10 @@ if __name__ == "__main__":
     parser.add_argument("--preview", action='store_true', default=False, help="Plot the results.")
     parser.add_argument("--overlap", action='store_true', default=False, help="Plot the overlap.")
     parser.add_argument("--verbose", action='store_true', default=False, help="Verbose output.")
-    parser.add_argument("--measure", action='store_true', default=False, help="Store the measure's results.")
+    parser.add_argument("--measure", action='store_true', default=True, help="Store the measure's results.")
     parser.add_argument("--pause", action='store_true', default=False, help="Pause for every model execution.")
-    parser.add_argument("--forget", action='store_true', default=False, help="Forget any cached data.")
-    parser.add_argument("--seed", type=int, default=27, help="Random seed.")
+    parser.add_argument("--forget", action='store_true', default=True, help="Forget any cached data.")
+    parser.add_argument("--seed", type=int, nargs='+', default=[11, 27, 42], help="Random seed(s). Provide one or more integers.")
     parser.add_argument("--noise", type=float, default=0.05, help="Noise level for the dataset.")
     parser.add_argument("--precision", type=float, default=1e-30, help="Precision for the optimisation problems.")
     parser.add_argument("--photos", action='store_true', default=False, help="paper photos.")
@@ -94,17 +94,17 @@ if __name__ == "__main__":
 
     elif args.paper == "dev":
         models = [
-            "pca",
-            "isomap",
-            "isomap.eng",
-            "lle",
-            "hlle",
-            "le",
-            "ltsa",
-            "kpca",
-            "tsne",
-            "mvu",
-            "mvu.eng",
+            # "pca",
+            # "isomap",
+            # "isomap.eng",
+            # "lle",
+            # "hlle",
+            # "le",
+            # "ltsa",
+            # "kpca",
+            # "tsne",
+            # "mvu",
+            # "mvu.eng",
             "mvu.based",
         ]
         dataset_list = [
@@ -150,36 +150,40 @@ if __name__ == "__main__":
             'coil20', 
             'mit-cbcl',
         ]
-        for dataname in dataset_list:
-            X, labels, t = get_dataset(dataname, args.n_points, args.noise, random_state=args.seed, cached=not args.forget)
-            None_1_NN = utils.one_NN(X, labels)
-            print(f"loaded {dataname} {None_1_NN}")
-            utils.add_measure({'dataname': dataname, 'model': 'none', '#neighs': 1, '#points': X.shape[0]}, None_1_NN)
+        # If multiple seeds are provided, run the 'none' preset for each seed
+        for seed in args.seed:
+            for dataname in dataset_list:
+                X, labels, t = get_dataset(dataname, args.n_points, args.noise, random_state=seed, cached=not args.forget)
+                None_1_NN = utils.one_NN(X, labels)
+                print(f"loaded {dataname} seed={seed} 1-NN={None_1_NN}")
+                # include 'seed' so add_measure can record it
+                utils.add_measure({'dataname': dataname, 'model': 'none', '#neighs': 1, '#points': X.shape[0], 'seed': seed}, None_1_NN)
         exit()
 
     else:
         raise ValueError("Paper preset not found.")
     
     try:
-        main(
-            paper=args.paper,
-            model_list=models,
-            dataset_list=dataset_list,
-            n_points=args.n_points,
-            k_small=args.k_small,
-            k_large=args.k_large,
-            threaded=args.threaded,
-            preview=args.preview if not args.threaded else False,
-            overlap=args.overlap if not args.threaded else False,
-            verbose=args.verbose if not args.threaded else False,
-            measure=args.measure,
-            pause=args.pause if not args.threaded else False,
-            seed=args.seed,
-            noise=args.noise,
-            precision=args.precision,
-            cached=not args.forget,
-            photos=args.photos,
-        )
+        for seed in args.seed:
+            main(
+                paper=args.paper,
+                model_list=models,
+                dataset_list=dataset_list,
+                n_points=args.n_points,
+                k_small=args.k_small,
+                k_large=args.k_large,
+                threaded=args.threaded,
+                preview=args.preview if not args.threaded else False,
+                overlap=args.overlap if not args.threaded else False,
+                verbose=args.verbose if not args.threaded else False,
+                measure=args.measure,
+                pause=args.pause if not args.threaded else False,
+                seed=seed,
+                noise=args.noise,
+                precision=args.precision,
+                cached=not args.forget,
+                photos=args.photos,
+            )
     finally:
         pass
         # utils.stamp.print("* Killing process")
